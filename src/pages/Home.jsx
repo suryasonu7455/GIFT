@@ -11,9 +11,7 @@ import SafeImage from '../components/SafeImage'
 import youthImage from '../assets/youth-parliament-at-gift-engineering-college.png'
 import campusImage from '../assets/gift-autonomous-college-bhubaneswar2-1.jpg'
 import hostelImage from '../assets/52023-e1691263820109.jpg'
-import recruiter1 from '../assets/1.jpg'
-import recruiter2 from '../assets/2-1.png'
-import recruiter3 from '../assets/3-1.png'
+import recruiterCollage from '../assets/recruiter-collage.jpg'
 import student1 from '../assets/t1.jpg'
 import student2 from '../assets/t2.jpg'
 import student3 from '../assets/t3.jpg'
@@ -103,11 +101,11 @@ export default function Home() {
       <WhyGiftGrid />
       <section className="py-16">
         <div className="container-gift">
-          <div className="text-center mb-9"><p className="text-academic-amber font-bold tracking-[3px] text-xs">CAREER SUCCESS</p><h2 className="section-title text-3xl md:text-4xl mt-2">Our Top Recruiters</h2></div>
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-5 items-center">
-            {[recruiter1,recruiter2,recruiter3].map((logo,i)=><div key={i} className="h-28 bg-white border border-slate-200 shadow-sm flex items-center justify-center p-5"><img src={logo} alt={`Recruiter ${i+1}`} className="max-h-20 max-w-full object-contain" loading="lazy"/></div>)}
-            {['TCS','Infosys','Accenture','Wipro'].map(name=><div key={name} className="h-28 bg-academic-slate border border-slate-200 flex items-center justify-center text-academic-navy font-black text-xl">{name}</div>)}
+          <div className="text-center mb-9">
+            <h2 className="section-title text-3xl md:text-4xl mt-2">Our Top Recruiters</h2>
+            <p className="max-w-4xl mx-auto mt-5 text-slate-600 text-base md:text-lg leading-7">Meet our top recruiters, where our bright students have been recently placed. Congratulations to all the students from GIFT Autonomous College!!</p>
           </div>
+          <img src={recruiterCollage} alt="GIFT Autonomous recruiter companies including IBM, Wipro, Tata, Tech Mahindra, Hexaware, Oracle and other leading employers" className="block w-full max-w-[1380px] mx-auto aspect-[1230/235] object-contain" loading="lazy"/>
         </div>
       </section>
       <section className="py-16 bg-academic-slate">
