@@ -27,6 +27,7 @@ import achievement2 from '../assets/a2.png'
 import achievement3 from '../assets/a3.png'
 import achievement4 from '../assets/a4.png'
 import achievement5 from '../assets/a5.png'
+import courseBadge from '../assets/images-150x150.png'
 
 export default function Home() {
   return (
@@ -47,7 +48,7 @@ export default function Home() {
                   <img src={courseImages[index]} alt={course.title} className="w-full h-32 object-cover" loading="lazy"/>
                   <h3 className="heading-serif text-lg text-academic-navy font-bold py-3">{course.title}</h3>
                   <div className="px-3 pb-4">
-                    <img src={courseImages[index]} alt="" aria-hidden="true" className="h-10 w-10 mx-auto object-contain mb-2"/>
+                    <img src={courseBadge} alt="" aria-hidden="true" className="h-10 w-10 mx-auto object-contain mb-2" loading="lazy"/>
                     <p className="text-xs text-slate-500 leading-5">{course.badge}</p>
                   </div>
                 </Link>

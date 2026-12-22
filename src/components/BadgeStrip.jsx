@@ -17,10 +17,10 @@ export default function BadgeStrip() {
   const assets=[naac,sae,aiims,nptel,iic,iso,iitBombay,iitKgp,atal,nba,siro,iao]
   return (
     <section className="bg-academic-slate border-y border-slate-200 py-7">
-      <div className="container-gift grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-12 gap-5 items-center">
+      <div className="container-gift grid grid-cols-6 md:grid-cols-6 lg:grid-cols-12 gap-x-2 gap-y-4 md:gap-5 items-center">
         {badges.map(([file, label], i) => (
           <div key={file} title={label} className="flex flex-col items-center text-center">
-            <SafeImage src={assets[i]} alt={label} className="h-14 w-14 md:h-16 md:w-16 aspect-square object-contain" fallbackClassName="h-14 w-14 md:h-16 md:w-16 rounded-full text-[9px]"/>
+            <SafeImage src={assets[i]} alt={label} className="h-9 w-9 sm:h-12 sm:w-12 md:h-16 md:w-16 aspect-square object-contain" fallbackClassName="h-9 w-9 sm:h-12 sm:w-12 md:h-16 md:w-16 rounded-full text-[8px] sm:text-[9px]"/>
           </div>
         ))}
       </div>

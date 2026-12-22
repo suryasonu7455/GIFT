@@ -30,7 +30,7 @@ export default function Navbar() {
 
   return (
     <header ref={headerRef} className="bg-[#e5eaec] nav-shadow sticky top-0 z-50">
-      <div className="container-gift h-[96px] md:h-[166px] flex items-center justify-start relative">
+      <div className="container-gift h-[56px] xl:h-[166px] flex items-center justify-between xl:justify-start relative">
         <Link to="/" className="hidden lg:flex absolute top-[72px] left-0 w-[128px] h-[128px] rounded-full bg-white border-[8px] border-white shadow-lg items-center justify-center z-20" aria-label="GIFT Autonomous home">
           <img src={giftLogo} alt="GIFT Autonomous" className="w-[112px] h-[112px] object-contain"/>
         </Link>
@@ -53,7 +53,7 @@ export default function Navbar() {
           ))}
           <button aria-label="Search" className="ml-2 p-2.5 rounded-full bg-academic-slate text-academic-navy"><Search size={17}/></button>
         </nav>
-        <button onClick={() => setOpen(true)} className="xl:hidden p-2 text-academic-navy" aria-label="Open menu"><Menu size={28}/></button>
+        <button onClick={() => setOpen(true)} className="xl:hidden ml-auto p-2 text-academic-navy" aria-label="Open menu"><Menu size={28}/></button>
       </div>
       {open && <div className="fixed inset-0 z-[60] xl:hidden">
         <button className="absolute inset-0 bg-black/50" onClick={() => setOpen(false)} aria-label="Close menu"/>
