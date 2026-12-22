@@ -1,0 +1,46 @@
+import { useState } from 'react'
+import PageBanner from '../components/PageBanner'
+import { LockKeyhole, Copy } from 'lucide-react'
+
+export default function OnlineFeePayment() {
+  const [copied, setCopied] = useState('')
+  const details = [
+    ['Account Number','32175072897'],
+    ['IFSC Code','SBIN0007187'],
+    ['Branch','CHANDAKA IIC'],
+  ]
+  const copy = async (value, label) => {
+    try {
+      await navigator.clipboard.writeText(value)
+    } catch {
+      const textArea = document.createElement('textarea')
+      textArea.value = value
+      document.body.appendChild(textArea)
+      textArea.select()
+      document.execCommand('copy')
+      document.body.removeChild(textArea)
+    }
+    setCopied(label)
+    setTimeout(() => setCopied(''), 1500)
+  }
+  return <>
+    <PageBanner title="Online Fee Payment"/>
+    <section className="py-16">
+      <div className="max-w-[1200px] mx-auto px-4 max-w-3xl">
+        <div className="border-t-4 border-academic-amber bg-academic-slate p-6 md:p-8">
+          <div className="flex items-center gap-2 text-academic-navy font-bold mb-6"><LockKeyhole className="text-academic-amber"/> SBI Bank Transfer Details</div>
+          {details.map(([label,value]) => (
+            <div key={label} className="grid sm:grid-cols-[180px_1fr_auto] gap-3 items-center p-4 border-b border-slate-200">
+              <b className="text-sm text-academic-navy">{label}</b>
+              <code className="font-bold text-slate-700">{value}</code>
+              <button onClick={() => copy(value,label)} className="px-4 py-2 bg-academic-navy text-white text-xs font-bold inline-flex items-center justify-center gap-1">
+                <Copy size={13}/>{copied === label ? 'Copied!' : 'Copy'}
+              </button>
+            </div>
+          ))}
+          <p className="text-sm text-slate-600 mt-5">Use these bank details for GIFT fee transfer. Preserve the transaction reference for the accounts office.</p>
+        </div>
+      </div>
+    </section>
+  </>
+}

@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Catamaran:wght@100..900&family=Lato:ital,wght@0,400;0,700;1,400;1,700&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,300;1,400;1,500;1,700;1,900&family=Source+Sans+Pro:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-academic-navy: #0B2C5D;
+  --color-academic-navy-dark: #071F43;
+  --color-academic-blue: #123F78;
+  --color-academic-amber: #F59E0B;
+  --color-academic-gold: #D97706;
+  --color-academic-white: #FFFFFF;
+  --color-academic-slate: #F1F5F9;
+  --color-academic-text: #1E293B;
+  --color-academic-muted: #64748B;
+  --font-sans: "Roboto", "Segoe UI", Arial, sans-serif;
+  --font-heading: "Roboto Slab", Georgia, "Times New Roman", serif;
+}
+
+:root { font-family: var(--font-sans); color: var(--color-academic-text); background: var(--color-academic-white); }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; }
+button, input, select, textarea { font: inherit; }
+.container-gift { width: min(1180px, calc(100% - 40px)); margin-inline: auto; }
+.heading-serif { font-family: var(--font-heading); }
+.font-poppins { font-family: "Poppins", sans-serif; }
+.nav-shadow { box-shadow: 0 3px 14px rgba(7,31,67,.12); }
+.section-title { color: var(--color-academic-navy); font-family: var(--font-heading); font-weight: 700; }
+.section-title::after { content: ""; display: block; width: 70px; height: 3px; background: var(--color-academic-amber); margin: 10px auto 0; }
+.page-banner { background: linear-gradient(90deg, rgba(7,31,67,.96), rgba(11,44,93,.82)), url('https://top-autonomous-college-in-odisha.gift.edu.in/wp-content/uploads/2023/06/gift-autonomous-college-bhubaneswar2-1.jpg') center/cover; }
+@keyframes float { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-8px) } }
+@media (max-width: 768px) { .container-gift { width: min(100% - 28px, 1180px); } }

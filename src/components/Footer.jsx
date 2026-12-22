@@ -1,0 +1,47 @@
+import { Link } from 'react-router-dom'
+import { MapPin, Phone, Mail, Facebook, Instagram, Youtube, Linkedin } from 'lucide-react'
+import { INSTITUTE_INFO } from '../data/navigation'
+
+export default function Footer() {
+  return (
+    <footer className="bg-[#1a1a1a] text-slate-200">
+      <div className="container-gift py-12 grid md:grid-cols-2 lg:grid-cols-4 gap-10">
+        <div>
+          <h3 className="heading-serif text-xl text-white mb-5">GIFT Autonomous</h3>
+          <p className="text-sm leading-6 text-slate-300">Gandhi Institute for Technology (GIFT), a leading autonomous engineering institution in Odisha.</p>
+          <div className="flex gap-3 mt-5">
+            {[Facebook, Instagram, Youtube, Linkedin].map((Icon,i)=><a key={i} href="https://www.gift.edu.in" target="_blank" rel="noreferrer" aria-label="GIFT website" className="w-9 h-9 rounded-full border border-white/20 flex items-center justify-center hover:bg-academic-amber hover:text-academic-navy"><Icon size={16}/></a>)}
+          </div>
+        </div>
+        <div>
+          <h3 className="heading-serif text-xl text-white mb-5">Quick Links</h3>
+          <div className="grid grid-cols-2 gap-2 text-sm">
+            <Link to="/about-the-institute" className="hover:text-academic-amber">About Institute</Link>
+            <Link to="/admission-inquiry" className="hover:text-academic-amber">Admissions</Link>
+            <Link to="/placement" className="hover:text-academic-amber">Placements</Link>
+            <Link to="/infrastructure" className="hover:text-academic-amber">Infrastructure</Link>
+            <Link to="/in-campus-hostels" className="hover:text-academic-amber">Hostels</Link>
+            <Link to="/awards-achievements" className="hover:text-academic-amber">Awards</Link>
+          </div>
+        </div>
+        <div>
+          <h3 className="heading-serif text-xl text-white mb-5">Campus Address</h3>
+          <div className="flex gap-3 text-sm leading-6"><MapPin className="text-academic-amber shrink-0" size={18}/><span>{INSTITUTE_INFO.campusAddress}</span></div>
+          <div className="flex gap-3 text-sm mt-3"><Phone className="text-academic-amber shrink-0" size={18}/><span>{INSTITUTE_INFO.phoneDisplay}</span></div>
+          <div className="flex gap-3 text-sm mt-3"><Mail className="text-academic-amber shrink-0" size={18}/><span>{INSTITUTE_INFO.email}</span></div>
+        </div>
+        <div>
+          <h3 className="heading-serif text-xl text-white mb-5">City Office</h3>
+          <div className="flex gap-3 text-sm leading-6"><MapPin className="text-academic-amber shrink-0" size={18}/><span>{INSTITUTE_INFO.cityOfficeAddress}</span></div>
+          <p className="mt-5 text-sm">Admission Help Desk<br/><b className="text-academic-amber">{INSTITUTE_INFO.phoneDisplay}</b></p>
+        </div>
+      </div>
+      <div className="border-t border-white/10">
+        <div className="container-gift h-14 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400">
+          <span>{INSTITUTE_INFO.copyright}</span>
+          <span>Privacy Policy · Terms</span>
+        </div>
+      </div>
+    </footer>
+  )
+}
