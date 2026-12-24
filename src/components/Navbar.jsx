@@ -34,6 +34,9 @@ export default function Navbar() {
         <Link to="/" className="hidden lg:flex absolute top-[72px] left-0 w-[128px] h-[128px] rounded-full bg-white border-[8px] border-white shadow-lg items-center justify-center z-20" aria-label="GIFT Autonomous home">
           <img src={giftLogo} alt="GIFT Autonomous" className="w-[112px] h-[112px] object-contain"/>
         </Link>
+        <Link to="/" className="lg:hidden flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white p-1 shadow-sm" aria-label="GIFT Autonomous home">
+          <img src={giftLogo} alt="GIFT Autonomous" className="h-full w-full object-contain"/>
+        </Link>
         <nav className="hidden xl:flex flex-wrap content-center items-center gap-x-5 gap-y-1 text-sm max-w-[820px] ml-[205px]" aria-label="Primary navigation">
           {NAV_ITEMS.map(item => item.children ? (
             <div key={item.label} className="h-10 flex items-center relative"
