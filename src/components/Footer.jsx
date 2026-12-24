@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { MapPin, Phone, Mail, Facebook, Instagram, Youtube, Linkedin } from 'lucide-react'
 import { INSTITUTE_INFO } from '../data/navigation'
+import campusRoadMap from '../assets/gift-engineering-college-road-map.webp'
 
 export default function Footer() {
   return (
@@ -9,6 +10,10 @@ export default function Footer() {
         <div>
           <h3 className="heading-serif text-xl text-white mb-5">GIFT Autonomous</h3>
           <p className="text-sm leading-6 text-slate-300">Gandhi Institute for Technology (GIFT), a leading autonomous engineering institution in Odisha.</p>
+          <a href="https://www.google.com/maps/dir/?api=1&destination=GIFT+Autonomous,+Bhubaneswar" target="_blank" rel="noreferrer" className="mt-5 block" aria-label="Open directions to GIFT Autonomous">
+            <img src={campusRoadMap} alt="Road map and distances to GIFT Autonomous College from Bhubaneswar railway station, airport and bus stand" className="w-full max-w-[320px] aspect-[713/466] object-contain bg-white" loading="lazy"/>
+            <span className="mt-2 inline-flex items-center gap-1 text-xs font-bold text-academic-amber">Campus directions <MapPin size={13}/></span>
+          </a>
           <div className="flex gap-3 mt-5">
             {[Facebook, Instagram, Youtube, Linkedin].map((Icon,i)=><a key={i} href="https://www.gift.edu.in" target="_blank" rel="noreferrer" aria-label="GIFT website" className="w-9 h-9 rounded-full border border-white/20 flex items-center justify-center hover:bg-academic-amber hover:text-academic-navy"><Icon size={16}/></a>)}
           </div>

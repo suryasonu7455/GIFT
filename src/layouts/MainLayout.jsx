@@ -3,6 +3,7 @@ import { useEffect } from 'react'
 import TopBar from '../components/TopBar'
 import Navbar from '../components/Navbar'
 import Footer from '../components/Footer'
+import ScrollToTopButton from '../components/ScrollToTopButton'
 
 export default function MainLayout() {
   const { pathname } = useLocation()
@@ -13,6 +14,7 @@ export default function MainLayout() {
       <Navbar />
       <main><Outlet /></main>
       <Footer />
+      <ScrollToTopButton />
     </div>
   )
 }

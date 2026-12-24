@@ -26,6 +26,7 @@ import achievement3 from '../assets/a3.png'
 import achievement4 from '../assets/a4.png'
 import achievement5 from '../assets/a5.png'
 import courseBadge from '../assets/images-150x150.png'
+import LocationMap from '../components/LocationMap'
 
 export default function Home() {
   return (
@@ -171,6 +172,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <LocationMap />
     </>
   )
 }
