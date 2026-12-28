@@ -1,10 +1,13 @@
 import { useState } from 'react'
 import PageBanner from '../components/PageBanner'
 import { LockKeyhole, Copy } from 'lucide-react'
+import paymentQr from '../assets/gift-sbi-upi-qr.jpg'
 
 export default function OnlineFeePayment() {
   const [copied, setCopied] = useState('')
+  const [copyError, setCopyError] = useState('')
   const details = [
+    ['Account Name','Gandhi Institute for Technology (GIFT)'],
     ['Account Number','32175072897'],
     ['IFSC Code','SBIN0007187'],
     ['Branch','CHANDAKA IIC'],
@@ -15,11 +18,19 @@ export default function OnlineFeePayment() {
     } catch {
       const textArea = document.createElement('textarea')
       textArea.value = value
+      textArea.setAttribute('readonly', '')
+      textArea.style.position = 'fixed'
+      textArea.style.opacity = '0'
       document.body.appendChild(textArea)
       textArea.select()
-      document.execCommand('copy')
+      const succeeded = document.execCommand('copy')
       document.body.removeChild(textArea)
+      if (!succeeded) {
+        setCopyError(`Could not copy ${label.toLowerCase()}. Select and copy the value instead.`)
+        return
+      }
     }
+    setCopyError('')
     setCopied(label)
     setTimeout(() => setCopied(''), 1500)
   }
@@ -38,8 +49,14 @@ export default function OnlineFeePayment() {
               </button>
             </div>
           ))}
-          <p className="text-sm text-slate-600 mt-5">Use these bank details for GIFT fee transfer. Preserve the transaction reference for the accounts office.</p>
+          <p className="text-sm text-slate-600 mt-5">Use the verified beneficiary details when transferring fees and retain the transaction reference for the accounts office.</p>
+          {copyError && <p role="status" className="mt-3 text-sm font-semibold text-red-700">{copyError}</p>}
         </div>
+        <aside className="mt-6 flex flex-col items-center border border-slate-200 bg-white p-6 text-center">
+          <h2 className="heading-serif text-xl font-bold text-academic-navy">Pay by UPI</h2>
+          <p className="mt-2 text-sm text-slate-600">Scan the official GIFT SBI UPI QR code.</p>
+          <img src={paymentQr} alt="GIFT SBI UPI payment QR code" className="mt-4 w-44 border border-slate-200" loading="lazy"/>
+        </aside>
       </div>
     </section>
   </>

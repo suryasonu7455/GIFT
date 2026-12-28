@@ -7,7 +7,7 @@ export default function Nirf() {
     <PageBanner title="NIRF Information"/>
     <InstituteContent intro={nirfInfo.intro} cards={nirfInfo.parameters}/>
     <div className="mx-auto max-w-[1200px] px-4 pb-14">
-      <ResourceCards title="NIRF Submission Reports" items={['Institutional Data Submission', 'NIRF Supporting Documents'].map(title => ({ title, description: 'Request the latest year-specific NIRF report and supporting documentation from GIFT.' }))}/>
+      <ResourceCards title="NIRF Submission Reports" items={nirfInfo.documents}/>
     </div>
   </>
 }

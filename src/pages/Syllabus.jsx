@@ -1,5 +1,5 @@
 import { useEffect } from 'react'
-import { useSearchParams } from 'react-router-dom'
+import { Link, useSearchParams } from 'react-router-dom'
 import { ExternalLink } from 'lucide-react'
 import PageBanner from '../components/PageBanner'
 import { syllabusEntries } from '../data/institutePages'
@@ -25,9 +25,9 @@ export default function Syllabus() {
         <p className="mt-4 leading-7 text-slate-600">{entry.description}</p>
         {entry.links?.length > 0 && <ul className="mt-5 grid gap-2 sm:grid-cols-2">
           {entry.links.map(item => <li key={item.title}>
-            <a href={item.href} target="_blank" rel="noreferrer" className="flex h-full items-center justify-between border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-academic-navy hover:border-academic-amber">
-              {item.title}<ExternalLink size={15} aria-hidden="true"/>
-            </a>
+            {item.to
+              ? <Link to={item.to} className="flex h-full items-center justify-between border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-academic-navy hover:border-academic-amber">{item.title}<ExternalLink size={15} aria-hidden="true"/></Link>
+              : <a href={item.href} target="_blank" rel="noreferrer" className="flex h-full items-center justify-between border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-academic-navy hover:border-academic-amber">{item.title}<ExternalLink size={15} aria-hidden="true"/></a>}
           </li>)}
         </ul>}
         {!entry.links?.length && <a href={`mailto:info@gift.edu.in?subject=${encodeURIComponent(`${entry.title} syllabus`)}`} className="mt-6 inline-block bg-academic-navy px-5 py-3 font-bold text-white hover:bg-academic-amber hover:text-academic-navy">Request official syllabus</a>}

@@ -24,8 +24,11 @@ export const yearWisePlacement = [
 ]
 
 export const placementRules = [
-  { title: 'Minimum CTC Assurance', text: 'GIFT provides placement assistance with a minimum CTC assurance subject to student eligibility and recruiter requirements.', value: 'Minimum CTC' },
-  { title: 'Attendance Requirement', text: 'Students must maintain at least 80% attendance to participate in placement activities.', value: '80%' },
-  { title: 'Skill Courses', text: 'Complete at least two approved skill development courses before placement drives.', value: '2 Courses' },
-  { title: 'Drive Participation', text: 'Eligible students must participate in at least 80% of applicable placement drives.', value: '80%' },
+  { title: 'Career Student Assurance', text: 'The published placement assistance scheme lists a minimum salary assurance for eligible career students.', value: '2.2 LPA' },
+  { title: 'Non-Career Student Assurance', text: 'The published placement assistance scheme lists a minimum salary assurance for eligible non-career students.', value: '1.2 LPA' },
+  { title: 'Academic Eligibility', text: 'Maintain at least 80% attendance in each semester and clear all subjects.', value: '80% attendance' },
+  { title: 'Third-Party Assessment', text: 'Qualify AMCAT or CoCubes with a minimum 70% score for Career Students or 50% for non-career students.', value: '70% / 50%' },
+  { title: 'Skill Courses and Drive Participation', text: 'Complete at least two in-house skill courses, such as AutoCAD, programming, Python, PHP, GIS, MS Project, or VLSI, and participate in at least 80% of eligible campus drives.', value: '2 courses · 80%' },
 ]
+
+export const placementAssurancePromise = 'The published scheme states that if a student fulfills the listed conditions and the institute does not meet its assurance, GIFT will pay twice the minimum salary assurance.'

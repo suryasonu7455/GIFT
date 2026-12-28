@@ -41,11 +41,13 @@ export const principalProfile = {
 }
 
 export const organogramLevels = [
-  { title: 'Chairman', description: 'Institutional leadership' },
-  { title: 'Vice Chairman', description: 'Strategic administration' },
-  { title: 'Principal', description: 'Academic and institutional administration' },
-  { title: 'Academic and Quality Leadership', description: 'Deans · Heads of Departments · IQAC · Controller of Examinations' },
-  { title: 'Institution Community', description: 'Faculty · Administrative staff · Technical and support teams' },
+  { title: 'Board of Governors', description: 'The apex body deliberates on institutional requirements and takes key decisions for the institute.' },
+  { title: 'Chairman', description: 'Leads the institute and oversees implementation of decisions and guidance from the governing council.' },
+  { title: 'Vice Chairman', description: 'Oversees day-to-day administration and supports smooth academic performance.' },
+  { title: 'Principal', description: 'Leads academic and administrative functions in line with management policies and statutory requirements.' },
+  { title: 'Deans and Department Heads', description: 'Deans lead Administration, Academics, R&D, Hostel Affairs, and Student Affairs, with department heads supporting academic delivery.' },
+  { title: 'Committees and Support Teams', description: 'Budget, purchase, training and placement, HR, feedback, timetable, examinations, research, hostel, student welfare, grievance, faculty, and support teams carry out institute functions.' },
+  { title: 'Academic and Advisory Councils', description: 'The Academic Council, Academic Advisory Committee, and Department Advisory Committees guide academic decisions and departmental work.' },
 ]
 
 export const programmes = [
@@ -205,22 +207,25 @@ export const iqacInfo = {
   ],
   outcomes: ['NAAC', 'NIRF', 'AICTE', 'BPUT', 'UGC Graded Autonomy', 'AISHE', 'MOOCs'],
   quickLinks: [
-    'IQAC Members',
-    'Institutional Distinctiveness & Best Practices',
-    'Student Satisfaction Survey 2023-24',
-    'Minutes of Meeting',
-    'NAAC Accreditations',
+    { title: 'IQAC Members', href: `${officialSite}/iqac-members/` },
+    { title: 'Institutional Distinctiveness & Best Practices', href: `${officialSite}/best-practices/` },
+    { title: 'Student Satisfaction Survey 2023-24', href: `${officialSite}/student-satisfaction-survey-2023-24-2/` },
+    { title: 'Minutes of Meeting', description: 'IQAC meeting minutes document quality reviews, actions, and institutional follow-up.' },
+    { title: 'NAAC Accreditations', description: 'NAAC accreditation documents and related institutional quality records.' },
   ],
 }
 
 export const nirfInfo = {
-  intro: 'GIFT’s NIRF information and submitted reports are published through official institutional disclosures. Contact the institute for the current year’s submission documents.',
+  intro: 'GIFT submits institutional information under the National Institutional Ranking Framework (NIRF), covering teaching resources, research, graduation outcomes, outreach, and perception.',
   parameters: [
     { title: 'Teaching, Learning & Resources', text: 'Faculty, student strength, infrastructure, and learning resources.' },
     { title: 'Research & Professional Practice', text: 'Research output, publications, and professional activities.' },
     { title: 'Graduation Outcomes', text: 'Student progression and graduation-related outcomes.' },
     { title: 'Outreach & Inclusivity', text: 'Regional representation, inclusivity, and outreach.' },
     { title: 'Perception', text: 'Institutional perception among relevant stakeholders.' },
+  ],
+  documents: [
+    { title: 'GIFT NIRF Submission', description: 'View or download the published NIRF institutional submission.', href: `${officialSite}/wp-content/uploads/2026/04/Gandhi-Institute-for-Technology-GIFT20260402-.pdf` },
   ],
 }
 
@@ -237,7 +242,13 @@ export const academicRegulations = [
 ]
 
 export const syllabusEntries = [
-  { id: 'diploma', title: 'Diploma', audience: 'Diploma programs', description: 'Diploma curriculum and syllabus information. Contact the academic office for the current official document.' },
+  { id: 'diploma', title: 'Diploma', audience: 'Diploma programs', description: 'Explore the Diploma engineering programme outlines offered by GIFT.', links: [
+    { title: 'Civil Engineering', to: '/programmes#diploma-civil' },
+    { title: 'Computer Science and Engineering', to: '/programmes#diploma-cse' },
+    { title: 'Electrical Engineering', to: '/programmes#diploma-electrical' },
+    { title: 'Electrical and Electronics Engineering', to: '/programmes#diploma-eee' },
+    { title: 'Mechanical Engineering', to: '/programmes#diploma-mechanical' },
+  ] },
   { id: 'btech', title: '2026 B-Tech Syllabus', audience: 'Undergraduate', description: 'Official curriculum structure and syllabus pages for the 2026 B-Tech programmes.', links: [
     { title: 'Syllabus Structure', href: `${officialSite}/2026p_b-tech_curriculum-structure-syllabus_coverpage/` },
     { title: 'Agriculture', href: `${officialSite}/2026p_b-tech-age_curriculum-structure-syllabus/` },
@@ -266,43 +277,81 @@ export const scholarshipOptions = [
 
 export const facilityHighlights = {
   canteen: [
-    { title: 'Campus dining', text: 'A convenient on-campus dining space for students, faculty, and staff.' },
-    { title: 'Student amenities', text: 'Seating and refreshment facilities support the daily campus experience.' },
-    { title: 'Hygiene and service', text: 'Food services are expected to follow safe handling and cleanliness practices.' },
+    { title: 'Canteen meals', text: 'The menu focuses on nutritious, wholesome food with meal service for hostellers, day boarders, and staff.' },
+    { title: 'Cooking and food safety', text: 'Automatic cooking, storage, and refrigeration facilities support hot breakfast, lunch, and dinner at reasonable rates.' },
+    { title: 'Waste recycling', text: 'A campus bio-plant converts canteen waste into manure and gas used for cooking.' },
+    { title: 'Cafeteria', text: 'The cafeteria provides an informal place to relax between classes, remains open through the week, and serves affordable food monitored by the canteen in-charge.' },
   ],
   sports: [
-    { title: 'Gymnasium', text: 'A campus fitness space for regular exercise and physical wellbeing.' },
-    { title: 'Outdoor sports', text: 'Playground facilities support outdoor sports, recreation, and student activities.' },
-    { title: 'Indoor games', text: 'Indoor games provide recreational options and opportunities to build teamwork.' },
+    { title: 'In-house Gymnasium', text: 'The campus fitness centre supports physical fitness, stamina, and wellbeing after daily classes.' },
+    { title: 'Sports Complex', text: 'GIFT encourages participation in games, sports, and track-and-field activities as part of student development.' },
+    { title: 'Ground and Indoor Games', text: 'An in-campus sports ground and dedicated indoor-games room support training and recreational play.' },
+    { title: 'Expert Training', text: 'Students receive intensive training under expert guidance and have earned distinctions at college and state levels.' },
   ],
 }
 
 export const alumniInfo = {
-  intro: 'GIFT alumni are part of a community connected by their education, experiences, and professional journeys.',
+  intro: 'Established in 2011, the GIFT Alumni Association (GIFAA) maintains a lifelong connection between the institute and its alumni community of more than six thousand members.',
   sections: [
-    { title: 'Stay connected', text: 'Alumni can connect with the institute to share professional updates, mentor students, and participate in campus activities.' },
-    { title: 'Support current students', text: 'Alumni engagement can create opportunities for career guidance, industry interaction, and knowledge sharing.' },
-    { title: 'Connect with GIFT', text: 'Contact info@gift.edu.in to enquire about alumni engagement and events.' },
+    { title: 'Lifelong connection', text: 'GIFAA helps alumni maintain a lasting relationship with GIFT and the people they studied alongside.' },
+    { title: 'Alumni contribution', text: 'Alumni contribute by guiding current students, sharing academic and career experience, and taking part in cultural and sports activities.' },
+    { title: 'Career and industry guidance', text: 'Alumni can help students understand current career options and prepare for recruitment in the corporate world.' },
   ],
 }
 
 export const conferenceInfo = {
   title: 'AGTSD-2026',
   subtitle: 'National Conference on Advances in Green Technology',
-  intro: 'AGTSD-2026 brings together academic, research, and industry participants to discuss advances and applications in green technology and sustainable development.',
-  themes: [
-    'Renewable energy and energy efficiency',
-    'Sustainable materials and green manufacturing',
-    'Environmental monitoring and resource management',
-    'Green technology for resilient communities',
+  dates: '30-31 October 2026',
+  mode: 'Hybrid (on campus and online)',
+  organizers: 'Department of Mechanical, Civil & Agricultural Engineering',
+  venue: 'GIFT Autonomous, Bhubaneswar',
+  intro: 'AGTSD-2026 is a multidisciplinary platform for professionals, scientists, researchers, academicians, and entrepreneurs to share advances in emerging technologies. It brings together recent work in Mechanical, Civil, and Agricultural Engineering, with a focus on sustainability, the circular economy, and Industry 4.0.',
+  importantDates: [
+    { event: 'Abstract submission closes', date: '30 September 2026' },
+    { event: 'Abstract acceptance notified', date: '10 October 2026' },
+    { event: 'Registration opens', date: '12 October 2026' },
+    { event: 'Full-length paper submission closes', date: '15 October 2026' },
+    { event: 'Conference days', date: '30-31 October 2026' },
   ],
-  note: 'For confirmed dates, submission instructions, registration details, and fee information, contact the conference organisers through GIFT’s official channels.',
+  themes: [
+    'Alternative energy and sustainable manufacturing',
+    'Robotics, automation, and Industry 4.0 technologies',
+    'Sustainable infrastructure and innovations in materials',
+    'Advances in construction technology',
+    'Technological innovation in Indian agriculture',
+    'Climate-smart agriculture, food, and nutritional security',
+  ],
+  registrationFee: 'Rs. 300 per paper',
+  participantLimit: 'Maximum 100 participants; registration is first come, first served. Selected candidates are notified by email.',
+  bankDetails: [
+    ['Account holder', 'Gandhi Institute For Technology'],
+    ['Account number', '30214673970'],
+    ['Bank', 'State Bank of India (SBI)'],
+    ['Branch', 'Chandaka IIC'],
+    ['IFSC code', 'SBIN0007187'],
+    ['UPI ID', 'abhijitmangaraj@ibl'],
+  ],
+  brochure: `${officialSite}/wp-content/uploads/2026/10/National_Conference_Brochure_1790139466-1.pdf`,
+  email: 'agtsd2026@gift.edu.in',
+  contacts: ['+91-7682838110', '+91-7873658642', '+91-6370151522', '+91-7873008103'],
+  accommodation: 'Accommodation is available only for outstation participants.',
+  transportation: 'College bus service is available from major hubs of Bhubaneswar.',
+  committee: [
+    { name: 'Prof. (Dr.) C. R. Mohanty', role: 'Principal · Chief Patron' },
+    { name: 'Dr. D. Mohan Reddy', role: 'Vice-Principal' },
+    { name: 'Dr. Amar Kumar Das', role: 'Head, Mechanical Engineering' },
+    { name: 'Prof. Surajit Pattnaik', role: 'Head, Civil Engineering' },
+    { name: 'Dr. Md. Khalid Khan', role: 'Head, Agricultural Engineering' },
+  ],
 }
 
 export const careerGuidance = [
-  { title: 'Career exploration', text: 'Understand career options aligned with academic interests, strengths, and emerging industry needs.' },
-  { title: 'Professional preparation', text: 'Develop communication, aptitude, interview, and workplace-readiness skills.' },
-  { title: 'Guidance and mentoring', text: 'Use faculty and placement-office guidance to plan next steps and prepare for opportunities.' },
+  { title: 'Training Department', text: 'General and specialized training begins early in a student’s programme to prepare for campus selection and work.' },
+  { title: 'Industrial Visits and Projects', text: 'Industrial visits, live projects, and technical competitions connect classroom learning with professional practice.' },
+  { title: 'Industry Collaborations', text: 'Collaborations with organizations such as Infosys, IBM, Oracle, CDAC, and Innovadors Labs support student development.' },
+  { title: 'Campus Connect and English Enhancement', text: 'Campus Connect and English Enhancement activities support communication and professional readiness.' },
+  { title: 'Pre-Placement and Oracle Training', text: 'Pre-Placement Training and Oracle Training prepare students for campus recruitment and technical assessments.' },
 ]
 
 export const faqEntries = [
@@ -405,9 +454,7 @@ const referencePageSpecs = [
 export const referencePages = Object.fromEntries(referencePageSpecs.map(([slug, title, intro]) => [slug, {
   title,
   intro,
-  sections: [
-    { title: 'Request current records', text: 'Official notices, approvals, schedules, and documents may change over time. Contact GIFT to confirm the latest version before relying on or submitting a record.' },
-  ],
+  sections: [],
 }]))
 
 referencePages['chairmans-message'].image = 'chairman-gift-dr-satya-prakash-panda.jpg'

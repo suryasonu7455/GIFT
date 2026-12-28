@@ -1,13 +1,17 @@
 import PageBanner from '../components/PageBanner'
-import SafeImage from '../components/SafeImage'
 import { organogramLevels } from '../data/institutePages'
+import organogramImage from '../assets/gift-bhubaneswar-organogram.png'
 
 export default function Organogram() {
   return <>
     <PageBanner title="Institution Organogram"/>
     <section className="py-12 md:py-16">
       <div className="mx-auto max-w-4xl px-4">
-        <p className="mb-9 text-center leading-7 text-slate-600">The institutional structure connects leadership, academic administration, quality assurance, examinations, departments, and support teams.</p>
+        <p className="mb-7 text-center leading-7 text-slate-600">GIFT follows a flat organisational structure intended to support timely decisions and effective execution. The Board of Governors is the apex decision-making body; academic, administrative, research, hostel, and student-welfare teams support the institute.</p>
+        <figure className="mb-10 border border-slate-200 bg-white p-3 shadow-sm">
+          <img src={organogramImage} alt="Official Gandhi Institute for Technology organisational chart" className="mx-auto max-h-[720px] w-full object-contain" loading="lazy"/>
+          <figcaption className="mt-2 text-center text-xs text-slate-500">Official GIFT institutional organogram</figcaption>
+        </figure>
         <ol className="relative mx-auto max-w-2xl border-l-2 border-academic-amber pl-7">
           {organogramLevels.map((level, index) => (
             <li key={level.title} className="relative pb-7 last:pb-0">
@@ -20,8 +24,6 @@ export default function Organogram() {
             </li>
           ))}
         </ol>
-        <SafeImage src={null} alt="Official GIFT institution organogram" className="mt-10 w-full" fallbackClassName="mt-10 aspect-[16/9] w-full"/>
-        <p className="mt-8 text-center text-sm text-slate-500">For the latest approved organogram document, contact <a className="font-bold text-academic-navy underline" href="mailto:info@gift.edu.in?subject=Institution%20Organogram">info@gift.edu.in</a>.</p>
       </div>
     </section>
   </>
