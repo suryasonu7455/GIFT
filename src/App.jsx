@@ -15,6 +15,8 @@ import VisionMission from './pages/VisionMission'
 import PrincipalsMessage from './pages/PrincipalsMessage'
 import Organogram from './pages/Organogram'
 import Programmes from './pages/Programmes'
+import MBA from './pages/MBA'
+import ProgrammeDetail from './pages/ProgrammeDetail'
 import Phd from './pages/Phd'
 import Publications from './pages/Publications'
 import Patents from './pages/Patents'
@@ -49,6 +51,8 @@ export default function App() {
           <Route path="principals-message" element={<PrincipalsMessage />} />
           <Route path="institution-organogram" element={<Organogram />} />
           <Route path="programmes" element={<Programmes />} />
+          <Route path="programmes/:programmeId" element={<ProgrammeDetail />} />
+          <Route path="mba" element={<MBA />} />
           <Route path="phd" element={<Phd />} />
           <Route path="publications" element={<Publications />} />
           <Route path="patents" element={<Patents />} />

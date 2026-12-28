@@ -11,7 +11,7 @@ export const INSTITUTE_INFO = {
 
 const page = (label, to) => ({ label, to })
 const external = (label, href) => ({ label, href, external: true })
-const course = (label, id) => page(label, `/programmes#${id}`)
+const course = (label, id) => page(label, `/programmes/${id}`)
 
 export const NAV_ITEMS = [
   { label: 'About', children: [
@@ -25,14 +25,10 @@ export const NAV_ITEMS = [
     ] },
     page('Approved Intake', '/approved-intake'),
     { label: 'Affiliations and Accreditations', children: [
-      page('AICTE', '/aicte-approval-letters'),
-      page('AISHE', '/aishe-accreditation-letter'),
-      page('BPUT', '/bput-affiliation-letter'),
-      page('DIPLOMA', '/diploma-affiliation-letter'),
-      page('ISO', '/iso-accreditation-letter'),
-      page('NBA', '/nba-accreditation-letter'),
-      page('NAAC', '/naac-accreditation-letter'),
-      page('ARIIA', '/ariia'),
+        page('AICTE', '/aicte'),
+        page('AISHE', '/aishe'),
+        page('BPUT', '/bput'),
+        page('Diploma', '/diploma'),
       page('Name Change', '/name-change'),
     ] },
     { label: 'Proceedings of GB', children: [
@@ -46,8 +42,8 @@ export const NAV_ITEMS = [
       page('Proceedings of 2nd ACM', '/2nd-academic-council-meeting'),
       page('Proceedings of 3rd ACM', '/proceedings-of-3rd-acm'),
       page('Academic Council Meeting 2025', '/academic-council-meeting-2025'),
-      page('Statutory Bodies', '/statutory-bodies'),
     ] },
+    page('Statutory Bodies', '/statutory-bodies'),
     { label: 'Audit', children: [
       page('Audit 2021-22', '/budget-2021'),
       page('Audit 2022-23', '/budget-2022-23'),
@@ -75,15 +71,15 @@ export const NAV_ITEMS = [
       course('Electronics and Communication Engineering', 'b-tech-ece'),
       course('Mechanical Engineering', 'b-tech-mechanical'),
     ] },
-    page('BBA', '/programmes#bba'),
-    page('BCA', '/programmes#bca'),
-    { label: 'MBA', children: [
-      course('MBA', 'mba'),
+    page('BBA', '/programmes/bba'),
+    page('BCA', '/programmes/bca'),
+    { label: 'MBA', to: '/mba', children: [
       course('Information Technology & Systems Management', 'it-systems'),
       course('Digital Marketing', 'digital-marketing'),
       course('Agri-Business Management', 'agri-business'),
       course('Working Professionals (WOP)', 'wop'),
     ] },
+    course('Master in Computer Application', 'mca'),
     { label: 'MTECH', children: [
       course('Construction and Technology Management', 'm-tech'),
       course('Environmental Engineering', 'm-tech-environmental'),
@@ -133,12 +129,12 @@ export const NAV_ITEMS = [
       page('Patents', '/patents'),
       page('Startups', '/startups'),
       page('Incubation Center', '/incubation-center'),
-      page('Code of Ethics for Research', '/code-of-ethics-for-research'),
-      page('Institutional Ethics Committee', '/institutional-ethics-committee'),
-      page('Research Advisory Committee', '/research-advisory-committee'),
-      page('Research Promotion Policy', '/research-policy'),
-      page('IPR', '/ipr'),
     ] },
+    page('Code of Ethics for Research', '/code-of-ethics-for-research'),
+    page('Institutional Ethics Committee', '/institutional-ethics-committee'),
+    page('Research Advisory Committee', '/research-advisory-committee'),
+    page('Research Promotion Policy', '/research-policy'),
+    page('IPR', '/ipr'),
     page('Publications', '/publications'),
   ] },
   { label: 'Placements', children: [
@@ -186,7 +182,7 @@ export const NAV_ITEMS = [
     page('Student Counselling Cell', '/student-counselling-cell'),
     page('Career Counselling Cell', '/career-counselling-cell'),
     page('Entrepreneurship Development Cell', '/entrepreneurship-development-cell'),
-    page('Loan and Scholarship', '/admission-scholarship'),
+    page('Loan and Scholarship', '/loan-and-scholarship'),
     page('National Service Scheme (NSS)', '/national-service-scheme-nss'),
   ] },
   { label: 'Links', children: [
@@ -199,13 +195,15 @@ export const NAV_ITEMS = [
     page('Placement Assistance', '/placement-assistance'),
     external('College Brochure', 'mailto:info@gift.edu.in?subject=College%20Brochure'),
     external('College Prospectus', 'https://college.gift.edu.in/website/prospectus-of-the-best-engineering-college-in-odisha-gift-bhubaneswar.pdf'),
-    page('Internal Quality Assurance', '/iqac'),
-    page('AQAR 2021-2022', '/aqar-2021-2022'),
-    page('Program Assessment Committee', '/program-assessment-committee'),
-    page('Annual Report', '/annual-report'),
-    page('Survey Analysis Report', '/survey-analysis-report'),
-    page('Stakeholders Survey', '/stakeholders-survey'),
-    page('e-Magazines', '/e-magazines'),
+    { label: 'Internal Quality Assurance', children: [
+      page('IQAC Overview', '/iqac'),
+      page('AQAR 2021-2022', '/aqar-2021-2022'),
+      page('Program Assessment Committee', '/program-assessment-committee'),
+      page('Annual Report', '/annual-report'),
+      page('Survey Analysis Report', '/survey-analysis-report'),
+      page('Stakeholders Survey', '/stakeholders-survey'),
+      page('e-Magazines', '/e-magazines'),
+    ] },
     page('Mandatory Disclosure', '/mandatory-disclosure'),
     page('Student Handbook', '/student-handbook'),
     page('Employee Handbook', '/employee-handbook'),

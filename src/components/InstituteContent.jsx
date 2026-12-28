@@ -1,4 +1,5 @@
 import { ArrowRight, BookOpen, Mail } from 'lucide-react'
+import { Link } from 'react-router-dom'
 
 export function InstituteContent({ intro, sections = [], cards = [], children }) {
   return (
@@ -12,7 +13,7 @@ export function InstituteContent({ intro, sections = [], cards = [], children })
                 <article key={card.title} className="h-full border border-slate-200 bg-white p-6 shadow-sm">
                   <h2 className="heading-serif text-xl font-bold text-academic-navy">{card.title}</h2>
                   <p className="mt-3 text-sm leading-7 text-slate-600">{card.text}</p>
-                  {card.to && <a className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-academic-navy hover:text-academic-gold" href={card.to}>{card.action || 'Learn more'}<ArrowRight size={15}/></a>}
+                  {card.to && <Link className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-academic-navy hover:text-academic-gold" to={card.to}>{card.action || 'Learn more'}<ArrowRight size={15}/></Link>}
                 </article>
               ))}
             </div>
@@ -31,6 +32,20 @@ export function InstituteContent({ intro, sections = [], cards = [], children })
                     </li>
                   ))}
                 </ul>
+              )}
+              {section.table && (
+                <div className="mt-5 overflow-x-auto bg-white">
+                  <table className="w-full min-w-[640px] text-left text-sm">
+                    <thead className="bg-academic-navy text-white">
+                      <tr>{section.table.columns.map(column => <th key={column} scope="col" className="px-4 py-3 font-semibold">{column}</th>)}</tr>
+                    </thead>
+                    <tbody>
+                      {section.table.rows.map((row, rowIndex) => <tr key={rowIndex} className="border-b border-slate-200 last:border-0">
+                        {row.map((cell, cellIndex) => <td key={cellIndex} className="px-4 py-3 align-top leading-6 text-slate-600">{cell}</td>)}
+                      </tr>)}
+                    </tbody>
+                  </table>
+                </div>
               )}
             </section>
           ))}

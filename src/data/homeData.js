@@ -82,11 +82,11 @@ export const recentArticles = [
 ]
 
 export const courseCards = [
-  { title: 'B.Tech', image: 'b-tech.png', badge: 'Accredited with NBA, AICTE', to: '/programmes#b-tech' },
-  { title: 'MBA', image: 'mba.jpg', badge: "ARIIA All India Rank '26'", to: '/programmes#mba' },
-  { title: 'MCA', image: 'master-of-computer-applications-cover-min.jpg', badge: 'NAAC With Grade A++', to: '/programmes#mca' },
-  { title: 'M.Tech', image: 'diploma.jpg', badge: 'OUWJ Excellency Award', to: '/programmes#m-tech' },
-  { title: 'Diploma', image: 'diploma.jpg', badge: 'ISO 9001:2008 Certified', to: '/programmes#diploma' },
+  { title: 'B.Tech', image: 'b-tech.png', badge: 'Accredited with NBA, AICTE', to: '/programmes/b-tech' },
+  { title: 'MBA', image: 'mba.jpg', badge: "ARIIA All India Rank '26'", to: '/mba' },
+  { title: 'MCA', image: 'master-of-computer-applications-cover-min.jpg', badge: 'NAAC With Grade A++', to: '/programmes/mca' },
+  { title: 'M.Tech', image: 'diploma.jpg', badge: 'OUWJ Excellency Award', to: '/programmes/m-tech' },
+  { title: 'Diploma', image: 'diploma.jpg', badge: 'ISO 9001:2008 Certified', to: '/programmes/diploma' },
   { title: 'Ph.D', image: 'phd.png', badge: '240+ Quality Papers', to: '/phd' },
 ]
 

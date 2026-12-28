@@ -16,9 +16,12 @@ export default function Programmes() {
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {courses.map(program => <article id={program.id} key={program.id} className="scroll-mt-24 border border-slate-200 bg-white p-6 shadow-sm">
               <p className="text-xs font-bold uppercase tracking-wider text-academic-gold">{program.category}</p>
-              <h3 className="heading-serif mt-2 text-xl font-bold text-academic-navy">{program.name}</h3>
+              <h3 className="heading-serif mt-2 text-xl font-bold text-academic-navy"><Link to={`/programmes/${program.id}`} className="hover:text-academic-gold">{program.name}</Link></h3>
               <p className="mt-3 text-sm leading-6 text-slate-600">{program.description}</p>
-              <Link to="/admission-inquiry" className="mt-5 inline-block text-sm font-bold text-academic-navy underline decoration-academic-amber decoration-2 underline-offset-4">Enquire about admission</Link>
+              <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2">
+                <Link to={`/programmes/${program.id}`} className="text-sm font-bold text-academic-navy underline decoration-academic-amber decoration-2 underline-offset-4">View programme details</Link>
+                <Link to="/admission-inquiry" className="text-sm font-bold text-academic-navy underline decoration-academic-amber decoration-2 underline-offset-4">Enquire about admission</Link>
+              </div>
             </article>)}
           </div>
         </section>

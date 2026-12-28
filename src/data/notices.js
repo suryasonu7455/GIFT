@@ -8,22 +8,19 @@ export const noticeLists = {
   parents: {
     title: 'Notice to Parents / Guardians',
     items: [
-      { date: 'Academic notice', title: 'Student attendance and academic progress', text: 'Parents and guardians are encouraged to stay in touch with the institute regarding attendance, academic progress, and student wellbeing.' },
-      { date: 'Campus information', title: 'Contact the institute for student updates', text: 'For current student or campus information, contact GIFT through its official phone and email channels.' },
+      { label: 'Official institute notice', title: 'Notice to Parents / Guardians', text: 'Open the institute’s published notice PDF for the complete announcement and instructions.', href: 'https://top-autonomous-college-in-odisha.gift.edu.in/wp-content/uploads/2026/09/1.pdf' },
     ],
   },
   employers: {
     title: 'Notice for Employers',
     items: [
-      { date: 'Recruitment', title: 'Campus recruitment collaboration', text: 'Employers interested in recruitment drives, industry interaction, or student engagement may contact the placement and corporate relations team.' },
-      { date: 'Industry partnership', title: 'Connect with GIFT', text: 'Share recruitment requirements and proposed schedules with the institute to coordinate suitable campus engagement.' },
+      { label: 'Official institute notice', title: 'Notice for Employers', text: 'Open the institute’s published employer notice PDF for the complete announcement and instructions.', href: 'https://top-autonomous-college-in-odisha.gift.edu.in/wp-content/uploads/2026/09/3.pdf' },
     ],
   },
   gate2027: {
     title: 'Notice: GATE 2027',
     items: [
-      { date: 'GATE 2027', title: 'Plan for the GATE examination', text: 'Candidates should check the official GATE website for confirmed dates, eligibility, application instructions, and examination updates.' },
-      { date: 'Preparation', title: 'Academic guidance', text: 'Students may contact their department to enquire about faculty guidance and preparation support.' },
+      { label: 'Official institute notice', title: 'Notice: GATE 2027', text: 'Open the institute’s published GATE 2027 notice PDF for the complete announcement and instructions.', href: 'https://top-autonomous-college-in-odisha.gift.edu.in/wp-content/uploads/2026/09/2.pdf' },
     ],
   },
 }
