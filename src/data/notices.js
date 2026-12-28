@@ -1,22 +1,50 @@
-export const notices = [
-  { date: '27 Jun 2022', title: 'Apply as a Supervisor/Co-Supervisor to Ph.D program', text: 'For queries, contact Mrs Priyambada Nayak at +91-9861260253 or dr.priyambada@gift.edu.in', to: '/about-institute' },
-  { date: '27 Jun 2022', title: 'GIFT: An MSME Incubation Centre', text: 'GIFT College is recognized as a Host Institute/Business Incubator for implementation of the MSME scheme.', to: '/about-institute' },
-  { date: '27 Jun 2022', title: 'Transcending Border', text: 'GIFT signed an MoU with Prince of Songkla University, Phuket, Thailand for collaborative academic and research exchange.', to: '/about-institute' },
+export const noticeTabs = [
+  { id: 'parents', label: 'Parents / Guardians', title: 'Notice to Parents / Guardians' },
+  { id: 'employers', label: 'Employers', title: 'Notice for Employers' },
+  { id: 'gate2027', label: 'GATE 2027', title: 'Notice: GATE 2027' },
 ]
 
 export const noticeLists = {
-  parents: { title: 'Notice to Parents / Guardians', items: ['Students must maintain required academic attendance and discipline.', 'Parents may coordinate with the admission or academic office for updates.'] },
-  employers: { title: 'Notice for Employers', items: ['Employers can partner with GIFT for campus recruitment and industry sessions.', 'Recruitment queries may be sent to the placement and corporate relations office.'] },
-  gate2027: { title: 'Notice: GATE 2027', items: ['GATE 2027 aspirants are encouraged to register for faculty-guided preparation.', 'Training schedules and application updates will be announced through official channels.'] },
+  parents: {
+    title: 'Notice to Parents / Guardians',
+    items: [
+      { date: 'Academic notice', title: 'Student attendance and academic progress', text: 'Parents and guardians are encouraged to stay in touch with the institute regarding attendance, academic progress, and student wellbeing.' },
+      { date: 'Campus information', title: 'Contact the institute for student updates', text: 'For current student or campus information, contact GIFT through its official phone and email channels.' },
+    ],
+  },
+  employers: {
+    title: 'Notice for Employers',
+    items: [
+      { date: 'Recruitment', title: 'Campus recruitment collaboration', text: 'Employers interested in recruitment drives, industry interaction, or student engagement may contact the placement and corporate relations team.' },
+      { date: 'Industry partnership', title: 'Connect with GIFT', text: 'Share recruitment requirements and proposed schedules with the institute to coordinate suitable campus engagement.' },
+    ],
+  },
+  gate2027: {
+    title: 'Notice: GATE 2027',
+    items: [
+      { date: 'GATE 2027', title: 'Plan for the GATE examination', text: 'Candidates should check the official GATE website for confirmed dates, eligibility, application instructions, and examination updates.' },
+      { date: 'Preparation', title: 'Academic guidance', text: 'Students may contact their department to enquire about faculty guidance and preparation support.' },
+    ],
+  },
 }
 
-export const syllabusEntries = [
-  { title: '2026 B-Tech Syllabus', audience: 'Undergraduate', status: 'Available for download at the academic office' },
-  { title: '2026P PG', audience: 'Postgraduate', status: 'Available for download at the academic office' },
-]
-
-export const faqs = [
-  { question: 'How can I apply for admission?', answer: 'Submit the online admission inquiry or contact the admission help desk.' },
-  { question: 'Which programs are offered?', answer: 'GIFT offers Diploma, B.Tech, BCA, BBA, MBA, MCA, M.Tech, Ph.D and selected specialized programs.' },
-  { question: 'How can parents get campus updates?', answer: 'Contact the academic office or submit an admission and student-services inquiry.' },
+export const notices = [
+  {
+    date: '27 Jun 2022',
+    title: 'Apply as a Supervisor / Co-Supervisor to Ph.D. Programme',
+    text: 'For queries, contact Mrs. Priyambada Nayak at +91-98612-60253 or dr.priyambada@gift.edu.in.',
+    to: '/phd',
+  },
+  {
+    date: '27 Jun 2022',
+    title: 'GIFT: An MSME Incubation Centre',
+    text: 'GIFT is recognized as a Host Institute / Business Incubator for implementation of the MSME scheme.',
+    to: '/about-the-institute',
+  },
+  {
+    date: '27 Jun 2022',
+    title: 'International academic collaboration',
+    text: 'GIFT has shared information about academic and research exchange collaboration with Prince of Songkla University, Phuket, Thailand.',
+    to: '/about-the-institute',
+  },
 ]

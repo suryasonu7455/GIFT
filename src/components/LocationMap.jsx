@@ -5,7 +5,7 @@ const directionsUrl = 'https://www.google.com/maps/dir/?api=1&destination=GIFT+A
 
 export default function LocationMap() {
   return (
-    <section className="bg-white py-14 md:py-16" aria-labelledby="location-map-title">
+    <section id="location-map" className="bg-white py-14 md:py-16 scroll-mt-24" aria-labelledby="location-map-title">
       <div className="max-w-[1200px] mx-auto px-4">
         <div className="text-center mb-7">
           <p className="text-academic-amber font-bold text-xs tracking-[3px]">VISIT OUR CAMPUS</p>

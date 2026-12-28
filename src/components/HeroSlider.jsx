@@ -42,16 +42,6 @@ export default function HeroSlider() {
       <div className="absolute bottom-5 left-1/2 -translate-x-1/2 flex gap-2">
         {heroSlides.map((_, i) => <button key={i} onClick={() => setIndex(i)} aria-label={`Slide ${i+1}`} className={`h-2.5 rounded-full transition-all ${i === index ? 'w-8 bg-academic-amber' : 'w-2.5 bg-white/70'}`}/>)}
       </div>
-      <div className="fixed right-0 top-[38%] z-40 hidden md:flex flex-col">
-        {[
-          ['W','bg-[#25D366]'],
-          ['f','bg-[#1877F2]'],
-          ['t','bg-[#1DA1F2]'],
-          ['▶','bg-[#FF0000]'],
-          ['in','bg-[#0A66C2]'],
-          ['◎','bg-[#C13584]'],
-        ].map(([label,color]) => <a key={label} href="#" aria-label={label} className={`w-10 h-10 flex items-center justify-center text-white font-bold ${color}`}>{label}</a>)}
-      </div>
     </section>
   )
 }
