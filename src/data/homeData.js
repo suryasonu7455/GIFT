@@ -1,7 +1,33 @@
 export const heroSlides = [
-  { image: 'https://top-autonomous-college-in-odisha.gift.edu.in/wp-content/uploads/2025/04/top-10-best-engineering-colleges-in-bhubaneswar.webp', title: 'GIFT Autonomous: NAAC A++ Accredited | Top in Odisha | Among India\'s Best!', subtitle: 'Learn, innovate and lead at GIFT Autonomous' },
-  { image: 'https://top-autonomous-college-in-odisha.gift.edu.in/wp-content/uploads/2023/06/gift-autonomous-college-bhubaneswar2-1.jpg', title: 'Learn. Innovate. Lead.', subtitle: 'A journey of excellence in education' },
-  { image: 'https://top-autonomous-college-in-odisha.gift.edu.in/wp-content/uploads/2023/08/12023-e1691263865609.jpg', title: 'Career-ready Education', subtitle: '98% student placement success' },
+  { image: 'https://top-autonomous-college-in-odisha.gift.edu.in/wp-content/uploads/2025/04/top-10-best-engineering-colleges-in-bhubaneswar.webp', title: 'GIFT Autonomous is a top engineering college in Odisha, accredited with the prestigious NAAC A++ grade.', subtitle: '' },
+  { image: 'https://top-autonomous-college-in-odisha.gift.edu.in/wp-content/uploads/2023/06/gift-autonomous-college-bhubaneswar2-1.jpg', title: "GIFT Autonomous: NAAC A++ Accredited | Top in Odisha | Among India's Best!", subtitle: '' },
+  { image: 'https://top-autonomous-college-in-odisha.gift.edu.in/wp-content/uploads/2023/08/12023-e1691263865609.jpg', title: 'GIFT Autonomous, Bhubaneswar', subtitle: 'An Autonomous Institution with A++ Grade by NAAC | Approved by UGC / AICTE / Govt. of Odisha' },
+]
+
+export const homepageIntroduction = {
+  title: 'GIFT Autonomous is a top engineering college in Odisha, accredited with the prestigious NAAC A++ grade.',
+  paragraphs: [
+    "Proud to announce that GIFT Autonomous continues to lead with NAAC A++ Accreditation and is in the list of top 10 of the top engineering colleges in Odisha, setting benchmarks in engineering education across Odisha and India. Proud to be NAAC A++ accredited and ranked among India's most prominent engineering colleges — GIFT Autonomous invites you to a journey of innovation, leadership, and success! GIFT Autonomous College, located in Bhubaneswar, is widely recognized as a leading engineering institution in Odisha and stands out in the list of top 10 prominent engineering colleges in Odisha, recognized for its academic excellence, placements, infrastructure, and overall reputation. The institution holds the distinction of being the only private engineering college in Odisha accredited with an 'A++' grade by the National Assessment and Accreditation Council (NAAC). GIFT's commitment to innovation and research has been nationally recognized. The Ministry of Education, Government of India, ranked the institute 29th in the All India level and designated it as a 'Band Excellent' institution in the ATAL Ranking of Institutions on Innovation Achievements (ARIIA).",
+  ],
+}
+
+export const topOdishaColleges = [
+  { name: 'Indian Institute of Technology (IIT), Bhubaneswar', text: "IIT Bhubaneswar is one of the best engineering colleges in Odisha. It's known for its high academic standards. The institute has a strong focus on research and innovation." },
+  { name: 'National Institute of Technology (NIT), Rourkela', text: 'NIT Rourkela is a premier engineering institute. It offers a wide range of programs. It is known for its strong industry connections.' },
+  { name: 'Veer Surendra Sai University of Technology (VSSUT), Burla', text: 'VSSUT Burla is one of the oldest engineering colleges in Odisha. The institute is known for its focus on technical education and research.' },
+  { name: 'College of Engineering and Technology (CET), Bhubaneswar', text: 'CET Bhubaneswar is a top-ranked engineering college. It offers a range of undergraduate and postgraduate programs. The institute is known for its strong industry interface.' },
+  { name: 'Institute of Technical Education and Research (ITER), Bhubaneswar', text: "ITER Bhubaneswar is a well-known private engineering college. It's part of Siksha 'O' Anusandhan University. It provides modern infrastructure and good placements." },
+  { name: 'KIIT University, Bhubaneswar', text: 'KIIT University is a popular choice for engineering aspirants. It offers a wide array of engineering disciplines. It is known for its focus on all-round development.' },
+  { name: 'Silicon Institute of Technology, Bhubaneswar', text: 'Silicon Institute of Technology is a well-regarded private college. The college emphasizes practical learning and industry exposure.' },
+  { name: 'Gandhi Institute of Engineering and Technology (GIET), Gunupur', text: 'GIET Gunupur is a prominent engineering college in southern Odisha. The institute focuses on providing quality technical education.' },
+  { name: 'CV Raman Global University, Bhubaneswar', text: 'CV Raman Global University is a leading private university. They offer various engineering programs. It emphasizes research and innovation.' },
+  { name: 'Gandhi Institute for Technology (GIFT Autonomous), Bhubaneswar', text: 'GIFT Autonomous Bhubaneswar is a well-established private engineering college. It is known for its experienced faculty and infrastructure.' },
+]
+
+export const collegeGuideSections = [
+  { title: 'Entrance Exams and Eligibility Criteria', text: 'JEE Main and OJEE are common entrance exams. Make sure you meet the requirements. Check the specific criteria for each college.' },
+  { title: 'Conclusion', text: 'Choosing the right engineering college is important. Think about accreditation, faculty, facilities, and placements. Research colleges. Visit the ones you like. Pick the best fit for you!' },
+  { title: 'What is NAAC accreditation?', text: "NAAC accreditation is a quality assurance process that evaluates the overall performance of educational institutions. It stands for the National Assessment and Accreditation Council, an autonomous body established by the University Grants Commission (UGC). The accreditation is based on various parameters like teaching-learning processes, infrastructure, student support services, research facilities, governance, and more. Receiving NAAC accreditation signifies that an institution has met certain standards of excellence in higher education. It serves as validation of the institution's commitment to providing quality education and continuous improvement. Institutions undergo a rigorous assessment process conducted by experts in the field to determine their grade. In essence, NAAC accreditation acts as a benchmark for stakeholders to assess the quality of education provided by an institution. It helps students make informed decisions about where to pursue their academic goals and also plays a significant role in institutional ranking within the educational landscape." },
 ]
 
 export const badges = [
@@ -22,19 +48,19 @@ export const badges = [
 export const ariiaHighlight = { rank: '29th All India', band: "'Band Excellent'", text: 'ATAL Ranking of Institutions on Innovation Achievements (ARIIA), Ministry of Education, Government of India' }
 
 export const stats = [
-  { value: 98, suffix: '%', label: 'Student Placement' },
-  { value: 325, suffix: '+', label: 'Corporate Relations' },
-  { value: 25, suffix: '%', label: 'Alumni Entrepreneur' },
-  { value: 80, suffix: '%', label: 'Certified Teachers' },
+  { value: 56, suffix: '%', label: 'Student Placement' },
+  { value: 185, suffix: '+', label: 'Corporate Relations' },
+  { value: 15, suffix: '%', label: 'Alumni Entrepreneur' },
+  { value: 46, suffix: '%', label: 'Certified Teachers' },
 ]
 
 export const whyGift = [
-  { title: "NAAC 'A++' Grade Autonomous College", text: 'GIFT meets standards of excellence across academic quality, governance, infrastructure and student support.', icon: 'Award' },
-  { title: 'High Rank and Great Reputation', text: 'Recognized as a leading engineering institution and awarded the Gandhi Award for Best Engineering College of Odisha.', icon: 'Trophy' },
-  { title: '31st: Top Emerging College of Excellence in India', text: 'GIFT is positioned 31st among Top Emerging Colleges of Excellence in India.', icon: 'TrendingUp' },
-  { title: '84th: Top Private Engineering Colleges', text: 'GIFT is ranked 84th among Top Private Engineering Colleges in the country.', icon: 'Medal' },
-  { title: 'Modern Learning and Facilities', text: 'Smart classrooms, advanced laboratories, digital resources and modern infrastructure support industry-ready education.', icon: 'Building2' },
-  { title: 'Affordable Education with Strong Returns', text: 'Quality technical education, career guidance and placement support provide excellent long-term value.', icon: 'BadgeIndianRupee' },
+  { title: "NAAC 'A++' Grade Autonomous College", text: "The accreditation signifies that GIFT Autonomous College has met standards of excellence across its operations. Many companies, as part of their campus recruiting programs, look at 'A' graded colleges.", icon: 'Award' },
+  { title: 'High rank and Great reputation', text: 'Awarded Best Engineering College of Odisha, GIFT Autonomous College has been ranked 31st as a Top Emerging College of Excellence in India and 84th among Top Private Engineering Colleges in the country.', icon: 'Trophy' },
+  { title: 'We deliver what We promise', text: 'Continuing 98%+ placement since 2011, employers include Oracle, Vodafone, Jindal Thermal Power, Shoppers Stop, ICICI, Samsung, Maruti Suzuki, TCS, Infosys, and NALCO.', icon: 'TrendingUp' },
+  { title: 'Award-winning Support', text: 'GIFT Autonomous College is supported by teachers, support staff, student counsellors, and activities managers.', icon: 'Medal' },
+  { title: 'Modern study spaces, Modern Teaching Methods', text: "Where you'll study is as important as what you'll study. Modern buildings and facilities support students' academic work.", icon: 'Building2' },
+  { title: "Nation's Most Affordable College with Best Returns", text: 'GIFT combines affordable education with the opportunity to gain a high-quality degree and prepare for professional careers.', icon: 'BadgeIndianRupee' },
 ]
 
 export const phdAdmission = {
@@ -56,12 +82,12 @@ export const recentArticles = [
 ]
 
 export const courseCards = [
-  { title: 'B.Tech', image: 'b-tech.png', badge: 'Accredited with NBA, AICTE', to: '/about-the-institute' },
-  { title: 'MBA', image: 'mba.jpg', badge: "ARIIA All India Rank '26'", to: '/about-the-institute' },
-  { title: 'MCA', image: 'master-of-computer-applications-cover-min.jpg', badge: 'NAAC With Grade A++', to: '/about-the-institute' },
-  { title: 'M.Tech', image: 'diploma.jpg', badge: 'OUWJ Excellency Award', to: '/about-the-institute' },
-  { title: 'Diploma', image: 'diploma.jpg', badge: 'ISO 9001:2008 Certified', to: '/about-the-institute' },
-  { title: 'Ph.D', image: 'phd.png', badge: '240+ Quality Papers', to: '/about-the-institute' },
+  { title: 'B.Tech', image: 'b-tech.png', badge: 'Accredited with NBA, AICTE', to: '/programmes#b-tech' },
+  { title: 'MBA', image: 'mba.jpg', badge: "ARIIA All India Rank '26'", to: '/programmes#mba' },
+  { title: 'MCA', image: 'master-of-computer-applications-cover-min.jpg', badge: 'NAAC With Grade A++', to: '/programmes#mca' },
+  { title: 'M.Tech', image: 'diploma.jpg', badge: 'OUWJ Excellency Award', to: '/programmes#m-tech' },
+  { title: 'Diploma', image: 'diploma.jpg', badge: 'ISO 9001:2008 Certified', to: '/programmes#diploma' },
+  { title: 'Ph.D', image: 'phd.png', badge: '240+ Quality Papers', to: '/phd' },
 ]
 
 export const transcendingAcademics = [

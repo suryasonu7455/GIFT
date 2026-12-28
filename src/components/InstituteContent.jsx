@@ -51,8 +51,8 @@ export function ResourceCards({ title = 'Official resources', items, contactEmai
             <BookOpen className="text-academic-amber" size={25}/>
             <h3 className="mt-3 font-bold text-academic-navy">{item.title}</h3>
             <p className="mt-2 flex-1 text-sm leading-6 text-slate-600">{item.description}</p>
-            <a className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-academic-navy hover:text-academic-gold" href={`mailto:${contactEmail}?subject=${encodeURIComponent(`Request: ${item.title}`)}`}>
-              Request current copy <Mail size={15}/>
+            <a className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-academic-navy hover:text-academic-gold" href={item.href || `mailto:${contactEmail}?subject=${encodeURIComponent(`Request: ${item.title}`)}`} target={item.href?.startsWith('http') ? '_blank' : undefined} rel={item.href?.startsWith('http') ? 'noreferrer' : undefined}>
+              {item.href ? 'View / Download' : 'Request current copy'} <Mail size={15}/>
             </a>
           </article>
         ))}

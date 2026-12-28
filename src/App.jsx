@@ -35,6 +35,7 @@ import Alumni from './pages/Alumni'
 import Conference from './pages/Conference'
 import Faq from './pages/Faq'
 import CareerGuidance from './pages/CareerGuidance'
+import ReferencePage from './pages/ReferencePage'
 
 export default function App() {
   return (
@@ -78,6 +79,7 @@ export default function App() {
           <Route path="faq" element={<Faq />} />
           <Route path="agtsd-2026" element={<Conference />} />
           <Route path="awards-achievements" element={<AwardsAchievements />} />
+          <Route path=":pageSlug" element={<ReferencePage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Route>
       </Routes>

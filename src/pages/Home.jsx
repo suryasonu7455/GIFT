@@ -6,7 +6,7 @@ import WhyGiftGrid from '../components/WhyGiftGrid'
 import { testimonials } from '../data/placements'
 import { notices } from '../data/notices'
 import { ArrowRight, Quote } from 'lucide-react'
-import { ariiaHighlight, phdAdmission, msmeCallout, recentArticles, courseCards, transcendingAcademics } from '../data/homeData'
+import { ariiaHighlight, phdAdmission, msmeCallout, recentArticles, courseCards, transcendingAcademics, homepageIntroduction, topOdishaColleges, collegeGuideSections } from '../data/homeData'
 import SafeImage from '../components/SafeImage'
 import youthImage from '../assets/youth-parliament-at-gift-engineering-college.png'
 import campusImage from '../assets/gift-autonomous-college-bhubaneswar2-1.jpg'
@@ -33,6 +33,16 @@ export default function Home() {
     <>
       <HeroSlider />
       <BadgeStrip />
+      <section className="py-12">
+        <div className="container-gift">
+          <div className="mx-auto max-w-5xl text-center">
+            <p className="text-academic-gold text-xs font-bold tracking-[3px]">GIFT AUTONOMOUS, BHUBANESWAR</p>
+            <h1 className="heading-serif mt-3 text-2xl font-bold leading-tight text-academic-navy md:text-3xl">{homepageIntroduction.title}</h1>
+            <div className="mx-auto my-5 h-1 w-16 bg-academic-amber"/>
+            {homepageIntroduction.paragraphs.map(paragraph => <p key={paragraph.slice(0, 40)} className="mt-3 leading-7 text-slate-600">{paragraph}</p>)}
+          </div>
+        </div>
+      </section>
       <section className="py-14">
         <div className="container-gift">
           <div className="text-center mb-9">
@@ -53,6 +63,27 @@ export default function Home() {
                 </Link>
               )
             })}
+          </div>
+        </div>
+      </section>
+      <section className="bg-academic-slate py-12 md:py-16">
+        <div className="container-gift">
+          <div className="mx-auto max-w-4xl text-center">
+            <h2 className="section-title text-2xl md:text-3xl">Top 10 Engineering Colleges in Odisha (2025)</h2>
+            <p className="mt-6 leading-7 text-slate-600">GIFT Autonomous, proudly accredited with a NAAC A++ grade, stands as a beacon of excellence in engineering education. Recognized as one of the top engineering colleges in Odisha, GIFT combines academic rigor, state-of-the-art infrastructure, and a student-centric approach to learning. Our commitment to innovation, research, and holistic development places us among the most prominent and respected institutions in India. At GIFT, we prepare students not just for successful careers, but for leadership roles in a rapidly evolving world.</p>
+            <h3 className="heading-serif mt-8 text-xl font-bold text-academic-navy">Here are the top 10 engineering colleges in Odisha for 2025:</h3>
+          </div>
+          <div className="mt-7 grid gap-3 md:grid-cols-2">
+            {topOdishaColleges.map((college, index) => <article key={college.name} className="flex gap-4 border border-slate-200 bg-white p-4">
+              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-academic-navy text-sm font-bold text-white">{String(index + 1).padStart(2, '0')}</span>
+              <div><h3 className="font-bold text-academic-navy">{college.name}</h3><p className="mt-1 text-sm leading-6 text-slate-600">{college.text}</p></div>
+            </article>)}
+          </div>
+          <div className="mx-auto mt-8 grid max-w-4xl gap-4">
+            {collegeGuideSections.map(section => <article key={section.title} className="border-l-4 border-academic-amber bg-white p-5 md:p-6">
+              <h3 className="heading-serif text-xl font-bold text-academic-navy">{section.title}</h3>
+              <p className="mt-3 text-sm leading-7 text-slate-600">{section.text}</p>
+            </article>)}
           </div>
         </div>
       </section>

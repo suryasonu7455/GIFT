@@ -10,16 +10,17 @@ export const testimonials = [
 ]
 
 export const recruiterDrives = [
-  { company: 'Federal Bank', role: 'Relationship / Operations', sector: 'Banking', eligibility: 'UG / PG', package: 'As per company policy', status: 'Open' },
-  { company: 'Cavisson Systems', role: 'Software / Technical', sector: 'IT Services', eligibility: 'CSE / IT / MCA', package: 'As per company policy', status: 'Open' },
-  { company: 'ADP', role: 'Associate / Technical', sector: 'Business Services', eligibility: 'B.Tech / MBA / MCA', package: 'As per company policy', status: 'Completed' },
-  { company: 'HGS', role: 'Operations / Support', sector: 'IT & BPO', eligibility: 'All UG / PG', package: 'As per company policy', status: 'Open' },
-  { company: 'Infinite Computer Solutions', role: 'Software Engineer', sector: 'IT Services', eligibility: 'CSE / IT / MCA', package: 'As per company policy', status: 'Open' },
-  { company: 'CSM Technologies', role: 'Software / Consulting', sector: 'Technology', eligibility: 'CSE / IT / MCA', package: 'As per company policy', status: 'Open' },
-  { company: 'TCS', role: 'Systems / Consulting', sector: 'IT Services', eligibility: 'B.Tech / MCA', package: 'As per company policy', status: 'Open' },
-  { company: 'Infosys', role: 'System Engineer', sector: 'IT Services', eligibility: 'CSE / IT / ECE', package: 'As per company policy', status: 'Upcoming' },
-  { company: 'Wipro', role: 'Project Engineer', sector: 'IT Services', eligibility: 'B.Tech / MCA', package: 'As per company policy', status: 'Upcoming' },
-  { company: 'HCLTech', role: 'Graduate Engineer', sector: 'Technology', eligibility: 'Engineering / MCA', package: 'As per company policy', status: 'Open' },
+  { company: 'FEDERAL BANK', date: '15 January 2020', package: '4.16 L / A' },
+  { company: 'CAVISSON Systems', date: '9 January 2020', package: 'Rs. 3.0 L / A' },
+]
+
+export const yearWisePlacement = [
+  { year: '2016-17', percentage: '68.68%' },
+  { year: '2017-18', percentage: '75.34%' },
+  { year: '2018-19', percentage: '79%' },
+  { year: '2019-20', percentage: '72%' },
+  { year: '2020-21', percentage: '69%' },
+  { year: '2021-22', percentage: '79%' },
 ]
 
 export const placementRules = [

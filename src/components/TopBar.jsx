@@ -4,18 +4,17 @@ import { INSTITUTE_INFO } from '../data/navigation'
 
 export default function TopBar() {
   return (
-    <div className="bg-[#FBECA5] text-[#312C66] text-[12px]">
-      <div className="container-gift h-[58px] sm:h-[68px] md:h-[82px] flex items-center">
-        <div className="hidden md:block w-[72px] shrink-0"/>
-        <div className="flex-1 text-center">
-          <Link to="/" className="block whitespace-nowrap text-[#4f74ff] font-heading text-[16px] sm:text-[21px] md:text-[34px] leading-[1.05] font-bold drop-shadow-sm">GIFT Autonomous Bhubaneswar</Link>
-          <p className="mt-1 text-[7px] sm:text-[8px] md:text-[10px] leading-tight font-bold text-[#312C66]">An Institution with A++ Grade by NAAC | UGC / AICTE / Govt. of Odisha</p>
+    <div className="bg-gift-brand-yellow text-gift-brand-ink text-[12px]">
+      <div className="container-gift relative flex h-[110px] justify-center pt-3 sm:h-[116px] md:h-[124px] xl:h-[130px] xl:justify-start xl:pt-0">
+        <div className="text-center xl:absolute xl:left-[135px] xl:top-[17px] xl:w-[620px]">
+          <Link to="/" className="block whitespace-nowrap font-heading text-[16px] font-bold leading-[1.05] text-gift-brand-blue drop-shadow-sm sm:text-[21px] md:text-[26px] xl:text-[38px]">GIFT Autonomous Bhubaneswar</Link>
+          <p className="mt-1 text-[7px] font-bold leading-tight text-gift-brand-ink sm:text-[8px] md:text-[9px] xl:text-[11px]">An Institution with A++ Grade by NAAC | UGC | Approved by UGC / AICTE / Govt. of Odisha</p>
         </div>
-        <div className="hidden lg:flex items-center gap-4 ml-5">
-          <a href={`tel:${INSTITUTE_INFO.phone}`} className="flex items-center gap-1.5"><Phone size={13}/> {INSTITUTE_INFO.phoneDisplay}</a>
-          <a href={`mailto:${INSTITUTE_INFO.email}`} className="flex items-center gap-1.5"><Mail size={13}/> {INSTITUTE_INFO.email}</a>
+        <div className="absolute left-1/2 top-[48px] flex -translate-x-1/2 items-center gap-3 whitespace-nowrap text-[10px] sm:top-[53px] md:top-[66px] md:text-xs xl:left-auto xl:right-0 xl:top-[39px] xl:ml-0 xl:translate-x-0">
+          <a href={`tel:${INSTITUTE_INFO.phone}`} className="flex items-center gap-1.5"><Phone size={12}/> {INSTITUTE_INFO.phoneDisplay}</a>
+          <a href={`mailto:${INSTITUTE_INFO.email}`} className="flex items-center gap-1.5"><Mail size={12}/> {INSTITUTE_INFO.email}</a>
         </div>
-        <Link to="/admission-inquiry" className="hidden xl:flex h-[54px] ml-5 items-center gap-2 px-5 rounded bg-[#2176a8] text-white font-bold hover:bg-academic-navy">
+        <Link to="/admission-inquiry" className="absolute left-1/2 top-[74px] flex h-[28px] -translate-x-1/2 items-center gap-2 rounded bg-gift-brand-cta px-4 text-[10px] font-bold text-white hover:bg-academic-navy md:top-[88px] md:h-[30px] md:text-xs xl:left-auto xl:right-0 xl:top-[59px] xl:h-[59px] xl:translate-x-0 xl:px-6 xl:text-sm">
           <Send size={13}/> Admission Enquiry Form
         </Link>
       </div>

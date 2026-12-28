@@ -1,46 +1,60 @@
 import { useEffect, useState } from 'react'
-import { ChevronLeft, ChevronRight } from 'lucide-react'
-import { Link } from 'react-router-dom'
+import { ChevronLeft, ChevronRight, CreditCard, Facebook, Instagram, Linkedin, MessageCircle, Twitter, Youtube } from 'lucide-react'
 import heroMain from '../assets/top-10-best-engineering-colleges-in-bhubaneswar.webp'
 import heroCampus from '../assets/gift-autonomous-college-bhubaneswar2-1.jpg'
 import heroActivity from '../assets/12023-e1691263865609.jpg'
 import { heroSlides } from '../data/homeData'
 
+const slideImages = [heroMain, heroCampus, heroActivity]
+const socialLinks = [
+  { label: 'Online Fee Payment', href: '/online-fee-payment', icon: CreditCard, color: 'bg-[#1356A2]' },
+  { label: 'WhatsApp', href: 'https://wa.me/917873008163', icon: MessageCircle, color: 'bg-[#25D366]' },
+  { label: 'Facebook', href: 'https://www.facebook.com/gift.edu.in', icon: Facebook, color: 'bg-[#1877F2]' },
+  { label: 'Twitter', href: 'https://twitter.com/giftbbsr', icon: Twitter, color: 'bg-[#1DA1F2]' },
+  { label: 'YouTube', href: 'https://www.youtube.com/channel/UCWOcEPamRSok5TZHdGX6JnQ', icon: Youtube, color: 'bg-[#FF0000]' },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/company/gandhi-institute-for-technology', icon: Linkedin, color: 'bg-[#0A66C2]' },
+  { label: 'Instagram', href: 'https://www.instagram.com/gift_bbsr_timeline/', icon: Instagram, color: 'bg-[#C13584]' },
+]
+
 export default function HeroSlider() {
   const [index, setIndex] = useState(0)
   const [paused, setPaused] = useState(false)
-  const slideImages = [heroMain, heroCampus, heroActivity]
   const [failed, setFailed] = useState({})
+
   useEffect(() => {
     if (paused) return undefined
-    const timer = setInterval(() => setIndex(v => (v + 1) % heroSlides.length), 5500)
+    const timer = setInterval(() => setIndex(value => (value + 1) % heroSlides.length), 5500)
     return () => clearInterval(timer)
   }, [paused])
-  const move = delta => setIndex(v => (v + delta + heroSlides.length) % heroSlides.length)
+
+  const move = delta => setIndex(value => (value + delta + heroSlides.length) % heroSlides.length)
+
   return (
-    <section onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)} className="relative min-h-[420px] sm:min-h-[460px] md:min-h-[520px] flex items-center py-12 md:py-16 overflow-hidden bg-academic-navy">
-      {heroSlides.map((slide, i) => (
-        <div key={slide.image} className={`absolute inset-0 transition-opacity duration-700 ${i === index ? 'opacity-100' : 'opacity-0'}`}>
-          {failed[i] ? <div className="w-full h-full bg-gradient-to-r from-academic-navy-dark to-academic-blue"/> :
-            <img src={slideImages[i]} alt={slide.title} className="w-full h-full object-cover object-center" onError={() => setFailed(value => ({ ...value, [i]: true }))}/>}
-          <div className="absolute inset-0 bg-gradient-to-r from-[#071F43]/90 via-[#071F43]/70 to-[#071F43]/20"/>
-          <div className="absolute right-[5%] top-1/2 -translate-y-1/2 hidden lg:block text-[260px] leading-none font-black text-white/[0.08] select-none">GIFT</div>
-          <div className="absolute inset-0 flex items-center">
+    <section onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)} className="relative flex min-h-[450px] items-center overflow-hidden bg-academic-navy md:min-h-[510px]">
+      {heroSlides.map((slide, slideIndex) => (
+        <div key={slide.image} aria-hidden={slideIndex !== index} className={`absolute inset-0 transition-opacity duration-700 ${slideIndex === index ? 'opacity-100' : 'opacity-0'}`}>
+          {failed[slideIndex]
+            ? <div className="h-full w-full bg-gradient-to-r from-academic-navy-dark to-academic-blue"/>
+            : <img src={slideImages[slideIndex]} alt="" className="h-full w-full object-cover object-center" onError={() => setFailed(value => ({ ...value, [slideIndex]: true }))}/>}
+          <div className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/45 to-black/20"/>
+          {slideIndex === index && <div className="absolute inset-0 flex items-center">
             <div className="container-gift text-white">
-              <div className="border-l-4 border-academic-amber pl-4 md:pl-5 max-w-3xl">
-                <p className="text-academic-amber font-bold tracking-[2px] md:tracking-[3px] text-[9px] sm:text-xs md:text-sm mb-3">WELCOME TO GIFT AUTONOMOUS</p>
-                <h1 className="heading-serif text-[28px] sm:text-4xl md:text-5xl font-bold leading-[1.12]">{slide.title}</h1>
-                <p className="mt-3 md:mt-4 text-sm sm:text-base md:text-xl text-slate-100">{slide.subtitle}</p>
-                {i === index && <Link to="/admission-inquiry" className="inline-flex mt-4 md:mt-6 px-5 md:px-6 py-2.5 md:py-3 text-sm md:text-base bg-academic-amber text-academic-navy-dark font-bold hover:bg-white">Admission Inquiry</Link>}
-              </div>
+              <h1 className="ml-12 max-w-[430px] font-heading text-[28px] font-normal leading-[1.2] sm:ml-16 sm:text-4xl md:ml-[7%] md:text-[40px]">{slide.title}</h1>
+              {slide.subtitle && <p className="ml-12 mt-4 max-w-[430px] text-sm leading-6 text-slate-100 sm:ml-16 md:ml-[7%] md:text-base">{slide.subtitle}</p>}
             </div>
-          </div>
+          </div>}
         </div>
       ))}
-      <button onClick={() => move(-1)} className="absolute left-2 md:left-3 top-1/2 -translate-y-1/2 w-8 h-8 md:w-10 md:h-10 rounded-full bg-white/20 text-white flex items-center justify-center hover:bg-academic-amber" aria-label="Previous"><ChevronLeft size={20}/></button>
-      <button onClick={() => move(1)} className="absolute right-2 md:right-3 top-1/2 -translate-y-1/2 w-8 h-8 md:w-10 md:h-10 rounded-full bg-white/20 text-white flex items-center justify-center hover:bg-academic-amber" aria-label="Next"><ChevronRight size={20}/></button>
-      <div className="absolute bottom-5 left-1/2 -translate-x-1/2 flex gap-2">
-        {heroSlides.map((_, i) => <button key={i} onClick={() => setIndex(i)} aria-label={`Slide ${i+1}`} className={`h-2.5 rounded-full transition-all ${i === index ? 'w-8 bg-academic-amber' : 'w-2.5 bg-white/70'}`}/>)}
+      <button onClick={() => move(-1)} className="absolute left-[5%] top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-gift-brand-yellow text-academic-navy hover:bg-white md:h-16 md:w-16" aria-label="Previous slide"><ChevronLeft size={25}/></button>
+      <button onClick={() => move(1)} className="absolute right-[5%] top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-gift-brand-yellow text-academic-navy hover:bg-white md:h-16 md:w-16" aria-label="Next slide"><ChevronRight size={25}/></button>
+      <div className="absolute bottom-4 left-1/2 flex -translate-x-1/2 gap-2 md:bottom-5" aria-label="Choose slide">
+        {heroSlides.map((_, slideIndex) => <button key={slideIndex} onClick={() => setIndex(slideIndex)} aria-label={`Slide ${slideIndex + 1}`} aria-current={slideIndex === index} className={`h-2.5 rounded-full transition-all ${slideIndex === index ? 'w-8 bg-academic-amber' : 'w-2.5 bg-white/70'}`}/>)}
+      </div>
+      <div className="fixed right-0 top-[38%] z-40 hidden flex-col md:flex" aria-label="Social and payment links">
+        {socialLinks.map(({ label, href, icon: Icon, color }) => {
+          const external = href.startsWith('http')
+          return <a key={label} href={href} target={external ? '_blank' : undefined} rel={external ? 'noreferrer' : undefined} aria-label={label} title={label} className={`flex h-10 w-10 items-center justify-center text-white ${color}`}><Icon size={18}/></a>
+        })}
       </div>
     </section>
   )

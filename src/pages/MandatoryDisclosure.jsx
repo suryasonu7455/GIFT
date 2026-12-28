@@ -1,5 +1,5 @@
 import PageBanner from '../components/PageBanner'
-import { InstituteContent } from '../components/InstituteContent'
+import { InstituteContent, ResourceCards } from '../components/InstituteContent'
 import { mandatoryDisclosure } from '../data/institutePages'
 
 export default function MandatoryDisclosure() {
@@ -7,9 +7,10 @@ export default function MandatoryDisclosure() {
     <PageBanner title={mandatoryDisclosure.title}/>
     <InstituteContent intro={mandatoryDisclosure.intro} sections={[
       { title: 'Institutional Summary', items: mandatoryDisclosure.details },
-      { title: 'Request the official disclosure', text: 'The current official disclosure file is not bundled with this frontend. Contact GIFT to receive the latest approved document.', items: [
-        { title: 'Email', text: 'info@gift.edu.in' },
-      ] },
-    ]}/>
+    ]}>
+      <ResourceCards title="Official Disclosure" items={[
+        { title: 'MANDATORY-DISCLOSURE.pdf', description: 'View or download the published mandatory disclosure document.', href: mandatoryDisclosure.href },
+      ]}/>
+    </InstituteContent>
   </>
 }

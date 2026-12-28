@@ -8,13 +8,36 @@ export const visionMission = {
   ],
 }
 
+export const aboutInstitute = {
+  paragraphs: [
+    'GIFT Autonomous, Bhubaneswar was established by the Balaram Panda Trust in 2007. Located on the outskirts of Bhubaneswar, the institute is connected by rail, road, and air. GIFT is an ISO 9001:2008 certified constituent college of the Gandhi Group of Institutions. Programmes include Diploma, B.Tech, BCA, BBA, MBA, MCA, M.Tech, and Ph.D.',
+    'The institute is approved by AICTE, New Delhi, under approval letter no. 760-82/(NDEG)/ET/2007/02 dated 06-07-2007, and is affiliated to BPUT, Rourkela, and SCTE&VT, Odisha for applicable programmes.',
+    'GIFT is accredited by NAAC with Grade A++. CSE, ECE, Mechanical, EEE, and Civil Engineering departments are accredited by NBA. The Ministry of Science & Technology, Government of India, recognizes GIFT as a Scientific and Industrial Research Organization (SIRO). The institute is also an authorized remote centre of IIT Bombay and IIT Kharagpur and a Host Institute / Business Incubator under the Ministry of MSME scheme.',
+    'GIFT aims to provide quality education to promising students through dedicated faculty, innovative teaching, research, and opportunities for academic and personal development.',
+  ],
+  acknowledgements: [
+    { title: 'AICTE Approval', text: 'Approved by AICTE, New Delhi.' },
+    { title: 'BPUT and SCTE&VT', text: 'Affiliated to BPUT and SCTE&VT for applicable programmes.' },
+    { title: 'NAAC and NBA', text: 'NAAC Grade A++ accreditation and NBA accreditation for five engineering branches.' },
+    { title: 'SIRO Recognition', text: 'Recognized by the Ministry of Science & Technology, Government of India.' },
+    { title: 'IIT Remote Centres', text: 'Authorized remote centre of IIT Bombay and IIT Kharagpur.' },
+    { title: 'MSME Incubation', text: 'Recognized as a Host Institute / Business Incubator under the MSME scheme.' },
+  ],
+}
+
 export const principalProfile = {
   name: 'Dr. Chitta Ranjan Mohanty',
   qualifications: 'B.Tech (UCE, Burla), M.Tech (Civil, IIT Kharagpur), Ph.D (Chemical, IIT Kharagpur)',
   role: 'Principal, GIFT',
   address: 'Bhubaneswar - 752054',
   email: 'principal@gift.edu.in',
-  message: 'Education is strengthened by opportunities to learn both inside and outside the classroom. GIFT encourages students to take part in co-curricular and extra-curricular activities alongside their academic work, and to pursue personal and professional growth with the motto “In Pursuit of Excellence.”',
+  message: [
+    'I am honoured and privileged to be the principal of this great Alma Mater. It is extremely exciting to begin the new Academic Year.',
+    'Today, an Educational Institute’s role is to pursue academic excellence and motivate and empower its students to be lifelong learners, critical thinkers, and productive members of an ever-changing global society. Two decades back, GIFT pledged to transform technical education in Odisha, working under the aegis of the well-established management of the Balaram Panda Trust. The institute strives to make the best possible efforts to inculcate strong values combined with academics and extra-curricular activities.',
+    'At GIFT, education aims to provide students an environment that incorporates authentic learning and personal development. It allows the students to solve the types of complex problems they face in today’s ever-changing and ever-evolving world. Our institute has an outstanding reputation for establishing high expectations and achieving efficacious results. Talents too are groomed through co-curricular and extra-curricular activities. This results in widening the scope of education and makes it more consequential.',
+    'We believe that excellence is the gradual result of striving to improve. Hence, our motto is “In Pursuit of Excellence.”',
+  ],
+  image: 'principal-dr-chitta-ranjan-mohanty.jpg',
 }
 
 export const organogramLevels = [
@@ -35,13 +58,50 @@ export const programmes = [
   { id: 'm-tech', name: 'M.Tech', category: 'Postgraduate', description: 'Advanced engineering study with specialization-based technical learning.' },
   { id: 'wop-ese', name: 'WOP: ESE', category: 'Specialized track', description: 'A Work Oriented Programme track in Energy Systems Engineering.' },
   { id: 'turbo-machinery', name: 'WOP: Turbo Machinery', category: 'Specialized track', description: 'A Work Oriented Programme track focused on turbo machinery.' },
-  { id: 'ai-ml', name: 'AI / ML', category: 'Specialized track', description: 'Specialized learning in artificial intelligence and machine learning.' },
+  { id: 'wop', name: 'Working Professionals (WOP)', category: 'Specialized track', description: 'A work-oriented programme option for eligible working professionals. Confirm current programme availability and admission criteria with the institute.' },
+  { id: 'ai-ml', name: 'Artificial Intelligence & Machine Learning (AI/ML)', category: 'Specialized track', description: 'Specialized learning in artificial intelligence and machine learning.' },
   { id: 'it-systems', name: 'IT & Systems Management', category: 'Specialized track', description: 'Management learning focused on information technology and systems.' },
   { id: 'digital-marketing', name: 'Digital Marketing', category: 'Specialized track', description: 'Specialized learning in digital marketing concepts and channels.' },
   { id: 'agri-business', name: 'Agri-Business Management', category: 'Specialized track', description: 'Management learning focused on agriculture and agribusiness.' },
+  { id: 'b-tech-agriculture', name: 'Agriculture Engineering', category: 'Undergraduate', description: 'Engineering education focused on agricultural systems and related technologies.' },
+  { id: 'b-tech-civil', name: 'Civil Engineering', category: 'Undergraduate', description: 'Engineering education covering civil infrastructure, design, and construction.' },
+  { id: 'b-tech-cse', name: 'Computer Science and Engineering', category: 'Undergraduate', description: 'Engineering study in computing, software, algorithms, and information systems.' },
+  { id: 'b-tech-cse-ai', name: 'Computer Science and Engineering (AI)', category: 'Undergraduate', description: 'Computer science studies with a focus on artificial intelligence.' },
+  { id: 'b-tech-eee', name: 'Electrical and Electronics Engineering', category: 'Undergraduate', description: 'Engineering study in electrical systems, electronics, and power applications.' },
+  { id: 'b-tech-ece', name: 'Electronics and Communication Engineering', category: 'Undergraduate', description: 'Engineering study in electronics, communications, and embedded systems.' },
+  { id: 'b-tech-mechanical', name: 'Mechanical Engineering', category: 'Undergraduate', description: 'Engineering study in mechanical systems, materials, design, and manufacturing.' },
+  { id: 'b-tech-cse-iot', name: 'Computer Science and Engineering (IoT)', category: 'Undergraduate', description: 'Computer science studies with a focus on connected devices and Internet of Things systems.' },
+  { id: 'm-tech-environmental', name: 'Environmental Engineering', category: 'Postgraduate', description: 'Advanced engineering study focused on environmental systems and sustainable infrastructure.' },
+  { id: 'm-tech-safety', name: 'Industrial Safety Engineering', category: 'Postgraduate', description: 'Advanced study in industrial safety, risk management, and workplace systems.' },
+  { id: 'm-tech-cse', name: 'Computer Science Engineering', category: 'Postgraduate', description: 'Advanced study in computer science and engineering.' },
+  { id: 'm-tech-aiml', name: 'Computer Science Engineering (AI/ML)', category: 'Postgraduate', description: 'Advanced study in computer science with artificial intelligence and machine learning.' },
+  { id: 'diploma-civil', name: 'Diploma in Civil Engineering', category: 'Diploma', description: 'Diploma study in civil engineering fundamentals and practical applications.' },
+  { id: 'diploma-cse', name: 'Diploma in Computer Science and Engineering', category: 'Diploma', description: 'Diploma study in computing, programming, and computer engineering.' },
+  { id: 'diploma-electrical', name: 'Diploma in Electrical Engineering', category: 'Diploma', description: 'Diploma study in electrical systems and engineering fundamentals.' },
+  { id: 'diploma-ee', name: 'Diploma in Electrical Engineering', category: 'Diploma', description: 'Diploma curriculum information for electrical engineering.' },
+  { id: 'diploma-eee', name: 'Diploma in Electrical and Electronics Engineering', category: 'Diploma', description: 'Diploma study in electrical and electronics engineering fundamentals.' },
+  { id: 'diploma-mechanical', name: 'Diploma in Mechanical Engineering', category: 'Diploma', description: 'Diploma study in mechanical engineering fundamentals and practical applications.' },
+  { id: 'applied-physics', name: 'Applied Physics', category: 'Postgraduate', description: 'Applied physics programmes and foundational science studies. Confirm the current programme options with GIFT.' },
+  { id: 'applied-chemistry', name: 'Applied Chemistry', category: 'Postgraduate', description: 'Applied chemistry programmes and foundational science studies. Confirm the current programme options with GIFT.' },
+  { id: 'applied-mathematics', name: 'Applied Mathematics', category: 'Postgraduate', description: 'Applied mathematics programmes and quantitative studies. Confirm the current programme options with GIFT.' },
+  { id: 'aviation', name: 'Aviation', category: 'Specialized track', description: 'Aviation-related programme information. Confirm current availability and admission criteria with the institute.' },
+  { id: 'industrial-safety-management', name: 'Industrial Safety Management', category: 'Specialized track', description: 'Specialized study in industrial safety management and safe work practices.' },
+  { id: 'integrated-mathematics', name: 'Applied Mathematics and Computing (Integrated MSc)', category: 'Postgraduate', description: 'Integrated study combining applied mathematics and computing.' },
+  { id: 'integrated-chemistry', name: 'Applied Chemistry (Integrated MSc)', category: 'Postgraduate', description: 'Integrated study in applied chemistry.' },
+  { id: 'integrated-physics', name: 'Applied Physics (Integrated MSc)', category: 'Postgraduate', description: 'Integrated study in applied physics.' },
+  { id: 'basic-science-humanities', name: 'Basic Science and Humanities', category: 'Specialized track', description: 'Foundational science and humanities teaching supporting the institute’s academic programmes.' },
 ]
 
 export const publicationYears = ['2012-19', '2020', '2021', '2022', '2023', '2024', '2025']
+
+const officialSite = 'https://top-autonomous-college-in-odisha.gift.edu.in'
+const publicationPdf = year => `${officialSite}/wp-content/uploads/2026/03/Publication-${year}.pdf`
+export const publicationArchives = Object.fromEntries(
+  publicationYears.map(year => [year, [
+    { title: `Publication-${year}.pdf`, description: `Official GIFT research publication archive for ${year}.`, href: publicationPdf(year) },
+  ]],
+  ),
+)
 
 export const patents = [
   {
@@ -81,7 +141,7 @@ export const researchPolicy = {
   sections: [
     { title: 'Research promotion', text: 'Support faculty and students in developing research proposals, undertaking scholarly work, and sharing outcomes through appropriate academic channels.' },
     { title: 'Ethical practice', text: 'Research activities are expected to follow applicable institutional policies, professional standards, and ethical requirements.' },
-    { title: 'Policy document', text: 'Contact the institute for the current Research Promotion Policy document and related guidance.' },
+    { title: 'Policy document', text: 'Read or download the official Research Promotion Policy.' , href: `${officialSite}/wp-content/uploads/2025/02/Research-Promotion-Policy.pdf` },
   ],
 }
 
@@ -110,6 +170,7 @@ export const antiRaggingDefinitions = [
 export const mandatoryDisclosure = {
   title: 'Mandatory Disclosure',
   intro: 'Institutional and regulatory disclosure information for GIFT Autonomous is provided through the institute’s official channels.',
+  href: `${officialSite}/wp-content/uploads/2024/11/MANDATORY-DISCLOSURE.pdf`,
   details: [
     'Institute: Gandhi Institute for Technology (GIFT) Autonomous',
     'Location: Gramadiha, Gangapada, Bhubaneswar, Odisha - 752054',
@@ -164,20 +225,37 @@ export const nirfInfo = {
 }
 
 export const academicCalendars = [
-  { title: 'Current Academic Calendar', description: 'Academic session schedule and important dates. Contact the academic office for the latest approved calendar.' },
-  { title: 'Examination Schedule', description: 'Examination dates are published through official institute and university notices.' },
+  { title: 'Academic Calendar 2023-24', description: 'Published GIFT academic calendar for the 2023-24 session.', href: `${officialSite}/wp-content/uploads/2025/01/Academic-Calendar_2023-24-5.xlsx` },
+  { title: 'Academic Calendar 2022-23', description: 'Published GIFT academic calendar for the 2022-23 session.', href: `${officialSite}/wp-content/uploads/2025/02/ACADEMIC-CALENDAR_2022-23.pdf` },
+  { title: 'Academic Calendar 2021-22', description: 'Published GIFT academic calendar for the 2021-22 session.', href: `${officialSite}/wp-content/uploads/2025/02/ACADEMIC-CALENDAR_2021-22.pdf` },
 ]
 
 export const academicRegulations = [
-  { title: 'BPUT Regulations', description: 'Academic regulations applicable to programs affiliated with Biju Patnaik University of Technology.' },
-  { title: '2022-23 Regulations', description: 'Academic regulations and curriculum information for the 2022-23 session.' },
-  { title: '2024-25 Regulations', description: 'Academic regulations and curriculum information for the 2024-25 session.' },
+  { title: 'BPUT Regulations', description: 'Published BPUT regulations for programmes affiliated to the university.', href: `${officialSite}/wp-content/uploads/2024/11/BPUT-Regulation-1.pdf` },
+  { title: 'Academic Regulations 2022-23', description: 'GIFT academic regulations effective from the 2022-23 academic year.', href: `${officialSite}/wp-content/uploads/2024/11/Academic-Regulations_GIFT_wef-AY-2022-23-2.pdf` },
+  { title: 'Academic Regulations 2024-25', description: 'Published GIFT academic regulations for the 2024-25 academic year.', href: `${officialSite}/wp-content/uploads/2024/11/Academic-Regulation-2024-25-1.pdf` },
 ]
 
 export const syllabusEntries = [
   { id: 'diploma', title: 'Diploma', audience: 'Diploma programs', description: 'Diploma curriculum and syllabus information. Contact the academic office for the current official document.' },
-  { id: 'btech', title: '2026 B-Tech Syllabus', audience: 'Undergraduate', description: 'B.Tech syllabus information for the 2026 academic cycle.' },
-  { id: 'pg', title: '2026P PG', audience: 'Postgraduate', description: 'Postgraduate syllabus information for the 2026P cycle.' },
+  { id: 'btech', title: '2026 B-Tech Syllabus', audience: 'Undergraduate', description: 'Official curriculum structure and syllabus pages for the 2026 B-Tech programmes.', links: [
+    { title: 'Syllabus Structure', href: `${officialSite}/2026p_b-tech_curriculum-structure-syllabus_coverpage/` },
+    { title: 'Agriculture', href: `${officialSite}/2026p_b-tech-age_curriculum-structure-syllabus/` },
+    { title: 'CSE', href: `${officialSite}/2026p_b-tech-cse_curriculum-structure-syllabus/` },
+    { title: 'CSE – AI', href: `${officialSite}/2026p_b-tech-cse-ai_curriculum-structure-syllabus/` },
+    { title: 'CSE – IOT', href: `${officialSite}/2026p_b-tech-cse-iot_curriculum-structure-syllabus/` },
+    { title: 'ECE', href: `${officialSite}/2026p_b-tech-ece_curriculum-structure-syllabus/` },
+    { title: 'EEE', href: `${officialSite}/2026p_b-tech-eee_curriculum-structure-syllabus/` },
+    { title: 'Mechanical Engineering', href: `${officialSite}/2026p_b-tech-me_curriculum-structure-syllabus/` },
+  ] },
+  { id: 'pg', title: '2026P PG', audience: 'Postgraduate', description: 'Official curriculum structure and syllabus pages for postgraduate programmes.', links: [
+    { title: 'M-Tech – CTM', href: `${officialSite}/2026p_m-tech-ctm_curriculum-structure-syllabus/` },
+    { title: 'M-Tech – Environmental Engineering', href: `${officialSite}/2026p_m-tech-envir-engg_curriculum-structure-syllabus/` },
+    { title: 'M-Tech – ISE', href: `${officialSite}/2026p_m-tech-ise_curriculum-structure-syllabus/` },
+    { title: 'M-Tech – Turbo Machinery', href: `${officialSite}/2026p_m-tech-turbomachinery_curriculum-structure-syllabus/` },
+    { title: 'MBA', href: `${officialSite}/2026p_mba_curriculum-structure-syllabus/` },
+    { title: 'MCA', href: `${officialSite}/2026p_mca_curriculum-structure-syllabus/` },
+  ] },
 ]
 
 export const scholarshipOptions = [
@@ -236,4 +314,130 @@ export const faqEntries = [
   { question: 'How can I enquire about hostels?', answer: 'See the In-Campus Hostels page and contact the institute for current availability, charges, and application details.' },
   { question: 'How do I confirm the fee amount?', answer: 'Use the Fees Structure page to contact GIFT. Confirm the current fee directly with the institute before making a payment.' },
   { question: 'Can I pay fees through this website?', answer: 'The current frontend displays bank transfer information only. It does not process or verify payments.' },
+]
+
+const referencePageSpecs = [
+  ['chairmans-message', "Chairman's Message", 'GIFT was established under the Balaram Panda Trust to expand access to technical education through quality teaching and modern facilities. The institute serves students from Odisha and eastern India through Diploma, undergraduate, and postgraduate programmes.'],
+  ['vice-chairmans-message', "Vice Chairman's Message", 'GIFT’s approach emphasizes hard work, open communication, teamwork, and responsibility. Learning should connect knowledge with real life and prepare students to respond to professional and social challenges.'],
+  ['affiliations-and-accreditations', 'Affiliations and Accreditations', 'GIFT is approved by AICTE and affiliated to BPUT, Rourkela, and SCTE&VT, Odisha for applicable programmes. The institute reports NAAC A++ accreditation, NBA accreditation for CSE, ECE, Mechanical, EEE, and Civil branches, and SIRO recognition.'],
+  ['approved-intake', 'Approved Intake', 'Approved intake information is published by academic year and programme. The reference website lists the 2025-26 intake document; verify the latest approved intake with the institute before applying.'],
+  ['aicte', 'AICTE Approval', 'AICTE approval documents and related technical education disclosures for GIFT. Contact the institute for current approval details.'],
+  ['aishe', 'AISHE', 'All India Survey on Higher Education (AISHE) information and institutional disclosures for GIFT.'],
+  ['bput', 'BPUT Affiliation', 'Biju Patnaik University of Technology affiliation information for programmes offered by GIFT.'],
+  ['sctevt-affiliation', 'Diploma Affiliation', 'State Council for Technical Education and Vocational Training affiliation information for applicable Diploma programmes.'],
+  ['aicte-approval-letters', 'AICTE Approval Letters', 'Approval letters and related disclosures from the All India Council for Technical Education.'],
+  ['aishe-accreditation-letter', 'AISHE Accreditation Letter', 'All India Survey on Higher Education institutional documents and declarations.'],
+  ['bput-affiliation-letter', 'BPUT Affiliation Letter', 'Affiliation documentation from Biju Patnaik University of Technology, Rourkela.'],
+  ['diploma-affiliation-letter', 'Diploma Affiliation Letter', 'Affiliation documents for Diploma programmes under SCTE&VT, Odisha.'],
+  ['iso-accreditation-letter', 'ISO Accreditation Letter', 'ISO certification information and institutional quality records.'],
+  ['nba-accreditation-letter', 'NBA Accreditation Letter', 'NBA accreditation information for applicable engineering branches.'],
+  ['naac-accreditation-letter', 'NAAC Accreditation Letter', 'NAAC accreditation information and institutional assessment records.'],
+  ['ariia', 'ARIIA', 'GIFT’s innovation achievement information, including its ARIIA recognition as 29th All India in the “Band Excellent” category.'],
+  ['name-change', 'Name Change', 'Institutional name-change record and supporting information published for reference.'],
+  ['governing-body-meeting-2022', 'Governing Body Meeting 2022', 'Proceedings and minutes for the 2022 Governing Body meeting.'],
+  ['governing-body-meeting-2023', 'Governing Body Meeting 2023', 'Proceedings and minutes for the 2023 Governing Body meeting.'],
+  ['governing-body-meeting-2024', 'Governing Body Meeting 2024', 'Proceedings and minutes for the 2024 Governing Body meeting.'],
+  ['governing-body-meeting-2025', 'Governing Body Meeting 2025', 'Proceedings and minutes for the 2025 Governing Body meeting.'],
+  ['proceedings-of-1st-acm', 'Proceedings of 1st Academic Council Meeting', 'Academic Council proceedings and institutional academic decisions.'],
+  ['2nd-academic-council-meeting', 'Proceedings of 2nd Academic Council Meeting', 'Academic Council proceedings and institutional academic decisions.'],
+  ['proceedings-of-3rd-acm', 'Proceedings of 3rd Academic Council Meeting', 'Academic Council proceedings and institutional academic decisions.'],
+  ['academic-council-meeting-2025', 'Academic Council Meeting 2025', 'Academic Council meeting information for the 2025 session.'],
+  ['statutory-bodies', 'Statutory Bodies', 'Information about statutory bodies that support institutional governance and academic administration.'],
+  ['budget-2021', 'Audit 2021-22', 'Audited financial and institutional records for the 2021-22 period.'],
+  ['budget-2022-23', 'Audit 2022-23', 'Audited financial and institutional records for the 2022-23 period.'],
+  ['budget-2023-24', 'Audit 2023-24', 'Audited financial and institutional records for the 2023-24 period.'],
+  ['academic-regulations-2024-25', 'Academic Regulations 2024-25', 'Academic regulations and curriculum rules applicable to the 2024-25 session.'],
+  ['academic-regulations-2022-23', 'Academic Regulations 2022-23', 'Academic regulations and curriculum rules applicable to the 2022-23 session.'],
+  ['bput-regulations', 'BPUT Regulations', 'University regulations applicable to programmes affiliated with Biju Patnaik University of Technology.'],
+  ['events-and-activities', 'Events and Activities', 'Academic, cultural, technical, and student-development events at GIFT.'],
+  ['institute-logo', 'Institute Logo', 'Official GIFT identity and institute logo information.'],
+  ['research-group', 'Research Groups', 'Research groups support collaboration between faculty and students around shared technical and interdisciplinary interests.'],
+  ['knowledge-transfer', 'Knowledge Transfer', 'Knowledge transfer connects academic research and expertise with practical needs in industry and society.'],
+  ['student-projects', 'Student Projects', 'Student projects apply academic learning through design, investigation, experimentation, and problem solving.'],
+  ['faculty-projects', 'Faculty Projects', 'Faculty-led projects support research, innovation, and academic collaboration.'],
+  ['seminars', 'Seminars', 'Seminars provide a platform for academic exchange, expert discussion, and presentation of current topics.'],
+  ['workshop', 'Workshops', 'Workshops provide practical and collaborative learning opportunities for students and faculty.'],
+  ['expert-talk', 'Expert Talks', 'Expert talks connect the GIFT community with perspectives from academia, research, and industry.'],
+  ['conference', 'Research Conferences', 'Research conferences provide opportunities to present work, exchange ideas, and connect with academic peers.'],
+  ['startups', 'Startups', 'GIFT supports entrepreneurship and innovation through student and institutional initiatives.'],
+  ['incubation-center', 'Incubation Center', 'The incubation centre supports entrepreneurship and enterprise development. GIFT is recognized as a Host Institute / Business Incubator under the MSME scheme.'],
+  ['code-of-ethics-for-research', 'Code of Ethics for Research', 'Research activities are expected to follow ethical, responsible, and transparent scholarly practices. Request the current institutional code from GIFT.'],
+  ['institutional-ethics-committee', 'Institutional Ethics Committee', 'The Institutional Ethics Committee provides review and oversight for research activities that require ethical consideration.'],
+  ['research-advisory-committee', 'Research Advisory Committee', 'The Research Advisory Committee supports research planning, quality, and institutional research development.'],
+  ['ipr', 'Intellectual Property Rights', 'Information about intellectual property, innovation, and the protection and responsible use of research outputs.'],
+  ['capacity-building-skill-enhancement', 'Capacity Building & Skill Enhancement', 'Capacity-building and skill-enhancement activities support students’ academic, professional, and personal development.'],
+  ['corporate-connections', 'Corporate Connections', 'Industry and corporate connections create opportunities for recruitment, expert interaction, internships, and academic collaboration.'],
+  ['internships', 'Internships', 'Internships allow students to gain workplace exposure and apply learning in professional settings. Contact the placement office for current opportunities.'],
+  ['recruiters', 'Recruiters', 'Information for employers and recruiters interested in engaging with GIFT students through campus recruitment.'],
+  ['employer-feedback', 'Employer Feedback', 'Employer feedback helps the institute understand workplace expectations and strengthen student preparation.'],
+  ['examination-notices', 'Examination Notices', 'Examination-related announcements and schedule information. Check official notices from GIFT and the affiliating university for current dates.'],
+  ['degree-certificates', 'Degree Certificates', 'Information and guidance relating to degree certificates and academic records. Contact the academic office for current procedures.'],
+  ['tender-tender-idea-lab', 'Tender / Idea Lab Notices', 'Tender notices and Idea Lab procurement announcements. Confirm current dates and submission requirements through official institute notices.'],
+  ['eligibility-criteria', 'Eligibility Criteria', 'Admission eligibility depends on the selected programme and applicable regulatory and university requirements. Contact admissions to confirm current criteria.'],
+  ['study-tours', 'Study Tours', 'Study tours connect classroom learning with field visits, practical observation, and exposure to professional environments.'],
+  ['hobby-clubs', 'Hobby Clubs', 'Hobby clubs give students opportunities to explore interests, collaborate, and participate in campus life.'],
+  ['24x7-medical-facility', '24x7 Medical Facility', 'Medical support information for students and campus visitors. Contact GIFT to confirm current services and emergency arrangements.'],
+  ['state-of-the-art-laboratories', 'State of the Art Laboratories', 'Laboratory facilities support practical learning, experimentation, and programme-specific technical education.'],
+  ['digital-library', 'Digital Library', 'Library and digital learning resources support study, teaching, and research. Contact the library for current access and services.'],
+  ['twin-city-transportation', 'Twin City Transportation', 'Transportation information for students travelling between Bhubaneswar and nearby communities. Confirm routes and schedules with the institute.'],
+  ['bio-metric-attendance-and-cctv-surveillance', 'Biometric Attendance and CCTV Surveillance', 'Campus attendance and surveillance systems support institutional operations and campus safety.'],
+  ['right-to-information-cell', 'Right to Information Cell', 'Information and contact guidance for requests under the Right to Information framework.'],
+  ['scholars-cell', "Scholar's Cell", 'Academic and research support information for scholars and doctoral students.'],
+  ['internal-complaint-committee', 'Internal Complaint Committee', 'The Internal Complaint Committee addresses complaints and supports a safe and respectful institutional environment.'],
+  ['sc-st-students-cell', 'SC & ST Students Cell', 'Support and guidance information for SC and ST students. Contact the institute for current assistance and committee details.'],
+  ['student-counselling-cell', 'Student Counselling Cell', 'Counselling support helps students seek guidance on personal, academic, and wellbeing concerns.'],
+  ['career-counselling-cell', 'Career Counselling Cell', 'Career counselling supports students as they explore career options and prepare for professional opportunities.'],
+  ['entrepreneurship-development-cell', 'Entrepreneurship Development Cell', 'The Entrepreneurship Development Cell promotes enterprise awareness, innovation, and entrepreneurial skills.'],
+  ['national-service-scheme-nss', 'National Service Scheme (NSS)', 'NSS activities encourage community engagement, service, and civic responsibility.'],
+  ['aqar-2021-2022', 'AQAR 2021-2022', 'Annual Quality Assurance Report information for the 2021-22 reporting period.'],
+  ['program-assessment-committee', 'Program Assessment Committee', 'Programme assessment supports the review of learning outcomes and continuous academic improvement.'],
+  ['annual-report', 'Annual Report', 'Institutional annual reports summarise academic activity, development, and key institutional information.'],
+  ['survey-analysis-report', 'Survey Analysis Report', 'Survey analysis supports review of stakeholder feedback and institutional improvement.'],
+  ['stakeholders-survey', 'Stakeholders Survey', 'Stakeholder feedback helps inform institutional planning, academic quality, and student support.'],
+  ['e-magazines', 'e-Magazines', 'Digital magazines highlight institutional activities, student work, and campus publications.'],
+  ['student-handbook', 'Student Handbook', 'The Student Handbook contains guidance, policies, and important information for students.'],
+  ['employee-handbook', 'Employee Handbook', 'The Employee Handbook contains institutional guidance and employment-related information.'],
+  ['faculty-details', 'Faculty Details', 'Faculty information supports student, parent, and stakeholder enquiries. Contact GIFT for current department-wise details.'],
+  ['form-16', 'FORM 16', 'Form 16 information and access guidance for eligible employees. Contact the institute office for assistance.'],
+  ['basic-science-humanities', 'Basic Science and Humanities', 'The Basic Science and Humanities department supports core science and humanities teaching across academic programmes.'],
+]
+
+export const referencePages = Object.fromEntries(referencePageSpecs.map(([slug, title, intro]) => [slug, {
+  title,
+  intro,
+  sections: [
+    { title: 'Request current records', text: 'Official notices, approvals, schedules, and documents may change over time. Contact GIFT to confirm the latest version before relying on or submitting a record.' },
+  ],
+}]))
+
+referencePages['chairmans-message'].image = 'chairman-gift-dr-satya-prakash-panda.jpg'
+referencePages['chairmans-message'].message = [
+  'The beacon of technical education has heralded a revolution in the higher education scenario of Odisha in the last decade. Gandhi Institute for Technology (GIFT), Bhubaneswar, which runs under the aegis of Balaram Panda Trust, is pioneering the constitutional provisions of Education for All by translating the aspirations of students of Odisha and eastern India into reality through qualitative technical education with state-of-the-art facilities.',
+  'The institute offers undergraduate and postgraduate courses including Diploma in Engineering, B.Tech, MBA, MCA, and M.Tech. The Diploma course is affiliated to SCTE&VT, Odisha; other programmes are affiliated to BPUT, Rourkela. GIFT is approved by AICTE, New Delhi, and the Government of Odisha.',
+  'The institute caters to the technical education needs of students from Odisha and neighbouring states. Located near Pitapalli Square, approximately 18 km from Bhubaneswar, the campus provides an environment for learning and professional growth.',
+]
+referencePages['vice-chairmans-message'].image = 'vice-chairman-dr-patitapaban-panda.jpg'
+referencePages['vice-chairmans-message'].message = [
+  'Our vision is based on hard work, open communication, a strong emphasis on teamwork, and a high level of responsibility. This culture prepares students to meet present-day challenges and understand their responsibilities to society and the nation.',
+  'Learning should be based on doing things and not merely knowing things. Unless learning solutions relate to real life and motivate the learner to acquire and apply knowledge, the process remains superficial. An engineering institution should help develop productive global leaders; GIFT has set specific objectives and planned activities to pursue excellence in technical education.',
+  'The institute’s service in creating personally mature, professionally equipped, and service-oriented graduates is worth mentioning. We believe in academic excellence and do not compromise on teaching standards or discipline.',
+]
+
+referencePages['approved-intake'].resources = [
+  {
+    title: 'Approved Intake 2025-26',
+    description: 'View or download the published approved intake document for 2025-26.',
+    href: 'https://top-autonomous-college-in-odisha.gift.edu.in/wp-content/uploads/2025/12/2025-26-1.pdf',
+  },
+]
+
+referencePages['affiliations-and-accreditations'].sections = [
+  { title: 'Institutional approvals and affiliations', items: [
+    'Approved by AICTE, New Delhi; affiliated to BPUT, Rourkela and SCTE&VT, Odisha for applicable programmes.',
+    'NAAC Grade A++ accreditation.',
+    'NBA accreditation for CSE, ECE, Mechanical, EEE, and Civil Engineering branches.',
+    'Recognized as a Scientific and Industrial Research Organization (SIRO) by the Ministry of Science & Technology, Government of India.',
+    'Remote Centre of IIT Bombay and IIT Kharagpur.',
+    'Recognized as a Host Institute / Business Incubator under the Ministry of MSME scheme.',
+  ] },
 ]
