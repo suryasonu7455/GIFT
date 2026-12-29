@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { ArrowUp, CreditCard, Facebook, Instagram, Linkedin, MessageCircle, Twitter, View, Youtube } from 'lucide-react'
+import { ArrowUp, CreditCard, Facebook, Instagram, Linkedin, MessageCircle, Twitter, Youtube } from 'lucide-react'
 import { floatingLinks } from '../data/floatingLinks'
 
 const icons = {
@@ -10,7 +10,6 @@ const icons = {
   youtube: Youtube,
   linkedin: Linkedin,
   instagram: Instagram,
-  tour: View,
 }
 
 export default function FloatingActions() {
@@ -28,7 +27,6 @@ export default function FloatingActions() {
       <nav className="fixed right-0 top-1/2 -translate-y-1/2 z-50 flex flex-col items-end gap-1" aria-label="Quick links">
         {floatingLinks.map(({ label, href, icon, colorClass }) => {
           const Icon = icons[icon]
-          const isTour = icon === 'tour'
 
           return (
             <a
@@ -40,9 +38,8 @@ export default function FloatingActions() {
               title={label}
               className={`group flex h-10 w-10 items-center overflow-hidden rounded-l-md text-white transition-all duration-300 ease-out hover:w-44 hover:pl-3 focus-visible:w-44 focus-visible:pl-3 ${colorClass}`}
             >
-              <span className={`flex h-10 w-10 shrink-0 items-center justify-center ${isTour ? 'flex-col gap-0 group-hover:flex-row group-hover:gap-1' : ''}`}>
-                <Icon size={isTour ? 15 : 19} aria-hidden="true"/>
-                {isTour && <span className="text-[9px] font-bold leading-none">360°</span>}
+              <span className="flex h-10 w-10 shrink-0 items-center justify-center">
+                <Icon size={19} aria-hidden="true"/>
               </span>
               <span className="max-w-0 overflow-hidden whitespace-nowrap opacity-0 transition-all duration-300 ease-out group-hover:mr-2 group-hover:max-w-[120px] group-hover:opacity-100 group-focus-visible:mr-2 group-focus-visible:max-w-[120px] group-focus-visible:opacity-100">
                 {label}

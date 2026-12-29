@@ -7,7 +7,7 @@ export default function EventCards() {
         <div className="mb-5 text-center">
           <h2 id="events-title" className="section-title text-2xl md:text-3xl">Transcending Academics</h2>
         </div>
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
           {transcendingAcademics.map(item => (
             <article key={item.title} className="group relative min-h-[210px] overflow-hidden bg-slate-900">
               <img src={item.image} alt={item.title} className="absolute inset-0 h-full w-full object-cover transition duration-300 group-hover:scale-105" loading="lazy"/>

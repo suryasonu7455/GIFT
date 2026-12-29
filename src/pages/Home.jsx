@@ -9,8 +9,7 @@ import TestimonialBanner from '../components/TestimonialBanner'
 import EventCards from '../components/EventCards'
 import NoticeCarousel from '../components/NoticeCarousel'
 import LocationMap from '../components/LocationMap'
-import { campusEnquiry, homepageAbout, homepageIntroduction, leadershipImages, leadershipIntroduction, recruiterIntroduction, recruiterPanels } from '../data/homeData'
-import campusImage from '../assets/gift-autonomous-college-bhubaneswar2-1.jpg'
+import { campusEnquiry, enquiryBannerImage, homepageAbout, homepageIntroduction, leadershipImages, leadershipIntroduction, recruiterIntroduction, recruiterPanels } from '../data/homeData'
 
 export default function Home() {
   return (
@@ -70,14 +69,21 @@ export default function Home() {
       <TestimonialBanner/>
       <EventCards/>
       <NoticeCarousel/>
-      <section className="relative overflow-hidden bg-academic-navy py-10 md:py-12" aria-label="Campus enquiry">
-        <img src={campusImage} alt="" aria-hidden="true" className="absolute inset-0 h-full w-full object-cover"/>
-        <div className="absolute inset-0 bg-black/50"/>
-        <div className="container-gift relative flex justify-end">
-          <div className="w-full max-w-sm bg-white p-5 text-center shadow-xl md:p-7">
-            <h2 className="heading-serif text-lg font-bold text-academic-navy">{campusEnquiry.title}</h2>
-            <a href={`tel:${campusEnquiry.phone}`} className="mt-1 block text-sm font-bold text-slate-700">{campusEnquiry.phone}</a>
-            <Link to={campusEnquiry.to} className="mt-4 inline-flex items-center justify-center bg-[#f6c221] px-5 py-3 text-xs font-bold text-academic-navy hover:bg-academic-navy hover:text-white">{campusEnquiry.buttonLabel}</Link>
+      <section
+        className="relative overflow-hidden bg-academic-navy bg-cover bg-center bg-no-repeat py-8 md:min-h-[280px] md:bg-fixed md:py-10"
+        style={{ backgroundImage: `url(${enquiryBannerImage})` }}
+        aria-label="Campus enquiry"
+      >
+        <div className="absolute inset-0 bg-black/55"/>
+        <div className="container-gift relative grid items-center md:min-h-[200px] md:grid-cols-12">
+          <div className="hidden md:col-span-7 md:block"/>
+          <div className="mx-auto w-full max-w-[394px] bg-white px-6 py-7 text-center shadow-xl md:col-span-4 md:col-start-9 md:mx-0 md:px-8 md:py-8">
+            <div className="mx-auto mb-3 h-px w-20 bg-[#ffbd0a]"/>
+            <h2 className="font-heading text-lg font-bold text-black">{campusEnquiry.title}</h2>
+            <a href={`tel:${campusEnquiry.phone.replace(/[^\d+]/g, '')}`} className="mt-1 block text-base font-bold text-[#e99a00]">{campusEnquiry.phone}</a>
+            <Link to={campusEnquiry.to} className="group mt-5 inline-flex min-h-[54px] w-full items-center justify-center gap-2 rounded-md bg-gradient-to-r from-[#ffc928] via-[#f5b800] to-[#f59e0b] px-5 text-base font-extrabold tracking-wide text-[#0b2545] shadow-[0_8px_18px_rgba(245,184,0,0.3)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_12px_24px_rgba(245,184,0,0.4)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+              {campusEnquiry.buttonLabel}<ArrowRight size={19} className="transition-transform group-hover:translate-x-1"/>
+            </Link>
           </div>
         </div>
       </section>

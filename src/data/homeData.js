@@ -8,6 +8,7 @@ import achievement1 from '../assets/a1.png'
 import achievement2 from '../assets/a2.png'
 import achievement3 from '../assets/a3.png'
 import achievement4 from '../assets/a4.png'
+import achievement5 from '../assets/a5.png'
 import recruiterPanel1 from '../assets/1.jpg'
 import recruiterPanel2 from '../assets/2-1.png'
 import recruiterPanel3 from '../assets/3-1.png'
@@ -31,6 +32,9 @@ export const heroSlides = [
     subtitle: 'An Autonomous Institution with A++ Grade by NAAC | Approved by UGC / AICTE / Govt. of Odisha',
   },
 ]
+
+export const achievementBackground = 'https://top-autonomous-college-in-odisha.gift.edu.in/wp-content/uploads/2023/06/achievements-1-2.png'
+export const enquiryBannerImage = 'https://top-autonomous-college-in-odisha.gift.edu.in/wp-content/uploads/2023/06/IMG_1062.png'
 
 export const homepageIntroduction = {
   title: 'GIFT Autonomous is a top engineering college in Odisha, accredited with the prestigious NAAC A++ grade.',
@@ -72,8 +76,8 @@ export const recruiterPanels = [
 export const recruiterIntroduction = 'Organizations across technology, manufacturing, finance, and services recruit GIFT graduates.'
 
 export const campusEnquiry = {
-  title: 'To visit our campus contact',
-  phone: '+917873008163',
+  title: 'To visit our Campus contact',
+  phone: '+91-7873008163',
   buttonLabel: 'Admission Inquiry',
   to: '/admission-inquiry',
 }
@@ -88,10 +92,11 @@ export const whyGift = [
 ]
 
 export const transcendingAcademics = [
-  { title: 'Hybrid Solar Car', text: 'A student engineering project developed at GIFT.', image: achievement1 },
-  { title: 'Hackathon', text: 'Student teams take part in technology challenges and competitions.', image: achievement2 },
-  { title: 'National Conference', text: 'Faculty and students contribute to conferences and academic events.', image: achievement3 },
-  { title: 'Student Achievements', text: 'GIFT learners represent the institute at national events.', image: achievement4 },
+  { title: 'Hybrid Solar Car', text: 'Developed by students and inaugurated by the Vice Chairman of GIFT, Dr. Patitapaban Panda.', image: achievement1 },
+  { title: 'HACKATHON', text: 'GIFT won the First Prize with a cash prize of Rs. One Lakh at IIT Guwahati.', image: achievement2 },
+  { title: 'National Conference', text: 'Awarded at the 33rd Convention of Mechanical Engineers and National Seminar at Udaipur, Rajasthan.', image: achievement3 },
+  { title: 'Graced by Honorable President of India', text: 'Technical paper presentation.', image: achievement4 },
+  { title: 'IIT Roorkee ROBOFEST 2K17', text: 'GIFT won 2nd and 3rd prize.', image: achievement5 },
 ]
 
 export const phdAdmission = {
