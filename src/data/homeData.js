@@ -11,12 +11,6 @@ import achievement4 from '../assets/a4.png'
 import recruiterPanel1 from '../assets/1.jpg'
 import recruiterPanel2 from '../assets/2-1.png'
 import recruiterPanel3 from '../assets/3-1.png'
-import badgeNba from '../assets/Tier-2-GIFT-by-NBA-1.png'
-import badgeNaac from '../assets/AGrade-GIFT-by-NAAC.webp'
-import badgeSiro from '../assets/GIFT-SIRO-certified-engineering-college.webp'
-import badgeIao from '../assets/GIFT-IAO-recognized.webp'
-import badgeAtal from '../assets/AICTE-training-and-learning-1.png'
-import badgeIso from '../assets/iso-9001-2008-certified.png'
 import leadershipImage1 from '../assets/youth-parliament-at-gift-engineering-college.png'
 import leadershipImage2 from '../assets/a1.png'
 import leadershipImage3 from '../assets/a2.png'
@@ -38,17 +32,6 @@ export const heroSlides = [
   },
 ]
 
-export const homeSocialLinks = [
-  { label: 'Online Fee Payment', href: '/online-fee-payment', icon: 'payment', color: '#1356a2' },
-  { label: 'WhatsApp', href: 'https://wa.me/917873008139', icon: 'whatsapp', color: '#25d366' },
-  { label: 'Facebook', href: 'https://www.facebook.com/gift.edu.in/', icon: 'facebook', color: '#1877f2' },
-  { label: 'Twitter', href: 'https://twitter.com/GIFTBBSR/', icon: 'twitter', color: '#1da1f2' },
-  { label: 'YouTube', href: 'https://www.youtube.com/@GIFTAutonomousBBSR', icon: 'youtube', color: '#ff0000' },
-  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/gandhi-institute-for-technology-gift-autonomous-70942079/', icon: 'linkedin', color: '#0a66c2' },
-  { label: 'Instagram', href: 'https://www.instagram.com/gift.autonomous.bhubaneswar/', icon: 'instagram', color: '#c13584' },
-  { label: 'Virtual Tour', href: 'https://www.google.com/maps/place/GIFT+Autonomous,+Bhubaneswar/', icon: 'tour', color: '#1356a2' },
-]
-
 export const homepageIntroduction = {
   title: 'GIFT Autonomous is a top engineering college in Odisha, accredited with the prestigious NAAC A++ grade.',
   text: 'GIFT Autonomous College, Bhubaneswar, offers engineering and management programmes with a focus on academic quality, practical learning, research, and student development.',
@@ -63,15 +46,6 @@ export const leadershipIntroduction = {
 }
 
 export const leadershipImages = [leadershipImage1, leadershipImage2, leadershipImage3, leadershipImage4]
-
-export const accreditationBadges = [
-  { image: badgeNba, label: 'NBA Tier 2 Accredited' },
-  { image: badgeNaac, label: 'NAAC A++ Grade' },
-  { image: badgeSiro, label: 'SIRO Recognized Research Centre' },
-  { image: badgeIao, label: 'International Accreditation Organization' },
-  { image: badgeAtal, label: 'AICTE ATAL' },
-  { image: badgeIso, label: 'ISO 9001:2008 Certified' },
-]
 
 export const courseCards = [
   { title: 'B.Tech', image: courseBtech, badge: 'Accredited with NBA, AICTE', to: '/programmes/b-tech' },

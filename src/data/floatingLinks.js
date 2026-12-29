@@ -1,0 +1,55 @@
+export const floatingLinks = [
+  {
+    label: 'Online Payment (SBI)',
+    href: 'https://top-autonomous-college-in-odisha.gift.edu.in/online-fee-payment/',
+    icon: 'payment',
+    colorClass: 'bg-[#1a3c6e]',
+  },
+  {
+    label: 'WhatsApp',
+    href: 'https://wa.me/917873008163',
+    icon: 'whatsapp',
+    colorClass: 'bg-[#25D366]',
+  },
+  {
+    label: 'Facebook',
+    href: 'https://www.facebook.com/',
+    icon: 'facebook',
+    colorClass: 'bg-[#1877F2]',
+    isPlaceholder: true,
+  },
+  {
+    label: 'Twitter',
+    href: 'https://twitter.com/',
+    icon: 'twitter',
+    colorClass: 'bg-[#1DA1F2]',
+    isPlaceholder: true,
+  },
+  {
+    label: 'YouTube',
+    href: 'https://www.youtube.com/@gandhiinstitutefortechnolo9195/streams',
+    icon: 'youtube',
+    colorClass: 'bg-[#FF0000]',
+  },
+  {
+    label: 'LinkedIn',
+    href: 'https://www.linkedin.com/',
+    icon: 'linkedin',
+    colorClass: 'bg-[#0A66C2]',
+    isPlaceholder: true,
+  },
+  {
+    label: 'Instagram',
+    href: 'https://www.instagram.com/',
+    icon: 'instagram',
+    colorClass: 'bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888]',
+    isPlaceholder: true,
+  },
+  {
+    label: '360° Virtual Tour',
+    href: 'https://top-autonomous-college-in-odisha.gift.edu.in/',
+    icon: 'tour',
+    colorClass: 'bg-[#f59e0b]',
+    isPlaceholder: true,
+  },
+]
