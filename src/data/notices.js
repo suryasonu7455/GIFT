@@ -40,8 +40,8 @@ export const notices = [
   },
   {
     date: '27 Jun 2022',
-    title: 'International academic collaboration',
-    text: 'GIFT has shared information about academic and research exchange collaboration with Prince of Songkla University, Phuket, Thailand.',
+    title: 'Transcending Border',
+    text: 'GIFT signed an MoU with Prince of Songkla University, Phuket, Thailand to enhance the quality of educational and research experience for students.',
     to: '/about-the-institute',
   },
 ]

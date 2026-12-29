@@ -5,12 +5,12 @@ const directionsUrl = 'https://www.google.com/maps/dir/?api=1&destination=GIFT+A
 
 export default function LocationMap() {
   return (
-    <section id="location-map" className="bg-white py-14 md:py-16 scroll-mt-24" aria-labelledby="location-map-title">
+    <section id="location-map" className="bg-white py-8 md:py-10 scroll-mt-24" aria-labelledby="location-map-title">
       <div className="max-w-[1200px] mx-auto px-4">
         <div className="text-center mb-7">
           <p className="text-academic-amber font-bold text-xs tracking-[3px]">VISIT OUR CAMPUS</p>
-          <h2 id="location-map-title" className="section-title mt-2 text-3xl md:text-4xl">Locate Us on Google Map</h2>
-          <p className="mx-auto mt-5 max-w-3xl text-sm md:text-base leading-7 text-slate-600">
+          <h2 id="location-map-title" className="section-title mt-2 text-2xl md:text-3xl">Locate Us via Google Map</h2>
+          <p className="mx-auto mt-3 max-w-3xl text-xs leading-5 text-slate-600 md:text-sm md:leading-6">
             GIFT Autonomous College, located on the outskirts of Bhubaneswar, is well connected by rail, road and air.
           </p>
         </div>
@@ -18,7 +18,7 @@ export default function LocationMap() {
           <iframe
             title="GIFT Autonomous College location on Google Maps"
             src={mapUrl}
-            className="block h-[320px] w-full md:h-[450px]"
+            className="block h-[260px] w-full md:h-[360px]"
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
             allowFullScreen

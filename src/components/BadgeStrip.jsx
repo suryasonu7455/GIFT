@@ -1,26 +1,13 @@
-import { badges } from '../data/homeData'
-import sae from '../assets/sae.png'
-import aiims from '../assets/aiims.png'
-import nptel from '../assets/nptel.png'
-import iic from '../assets/iic.png'
-import iso from '../assets/iso-9001-2008-certified.png'
-import iitBombay from '../assets/iit-bombay.png'
-import iitKgp from '../assets/iit-kharagpur.png'
-import atal from '../assets/AICTE-training-and-learning-1.png'
-import naac from '../assets/AGrade-GIFT-by-NAAC.webp'
-import nba from '../assets/Tier-2-GIFT-by-NBA-1.png'
-import siro from '../assets/GIFT-SIRO-certified-engineering-college.webp'
-import iao from '../assets/GIFT-IAO-recognized.webp'
 import SafeImage from './SafeImage'
+import { accreditationBadges } from '../data/homeData'
 
 export default function BadgeStrip() {
-  const assets=[naac,sae,aiims,nptel,iic,iso,iitBombay,iitKgp,atal,nba,siro,iao]
   return (
-    <section className="bg-academic-slate border-y border-slate-200 py-7">
-      <div className="container-gift grid grid-cols-6 md:grid-cols-6 lg:grid-cols-12 gap-x-2 gap-y-4 md:gap-5 items-center">
-        {badges.map(([file, label], i) => (
-          <div key={file} title={label} className="flex flex-col items-center text-center">
-            <SafeImage src={assets[i]} alt={label} className="h-9 w-9 sm:h-12 sm:w-12 md:h-16 md:w-16 aspect-square object-contain" fallbackClassName="h-9 w-9 sm:h-12 sm:w-12 md:h-16 md:w-16 rounded-full text-[8px] sm:text-[9px]"/>
+    <section className="border-y border-slate-200 bg-white py-3 md:py-4" aria-label="Accreditations and recognitions">
+      <div className="container-gift grid grid-cols-6 items-center justify-items-center gap-2 md:gap-5">
+        {accreditationBadges.map(({ image, label }) => (
+          <div key={label} title={label} className="flex items-center justify-center">
+            <SafeImage src={image} alt={label} className="h-10 w-10 aspect-square object-contain sm:h-12 sm:w-12 md:h-16 md:w-16" fallbackClassName="h-10 w-10 rounded-full text-[8px] sm:h-12 sm:w-12 md:h-16 md:w-16"/>
           </div>
         ))}
       </div>
