@@ -81,9 +81,7 @@ export default function Home() {
             <div className="mx-auto mb-3 h-px w-20 bg-[#ffbd0a]"/>
             <h2 className="font-heading text-lg font-bold text-black">{campusEnquiry.title}</h2>
             <a href={`tel:${campusEnquiry.phone.replace(/[^\d+]/g, '')}`} className="mt-1 block text-base font-bold text-[#e99a00]">{campusEnquiry.phone}</a>
-            <Link to={campusEnquiry.to} className="group mt-5 inline-flex min-h-[54px] w-full items-center justify-center gap-2 rounded-md bg-gradient-to-r from-[#ffc928] via-[#f5b800] to-[#f59e0b] px-5 text-base font-extrabold tracking-wide text-[#0b2545] shadow-[0_8px_18px_rgba(245,184,0,0.3)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_12px_24px_rgba(245,184,0,0.4)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
-              {campusEnquiry.buttonLabel}<ArrowRight size={19} className="transition-transform group-hover:translate-x-1"/>
-            </Link>
+            <Link to={campusEnquiry.to} className="mt-5 inline-flex min-h-[54px] w-full items-center justify-center rounded-md bg-[#ffbd0a] px-5 text-base font-bold text-white transition-colors hover:bg-[#e6a900]">{campusEnquiry.buttonLabel}</Link>
           </div>
         </div>
       </section>

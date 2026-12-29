@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import PageBanner from '../components/PageBanner'
-import { ArrowRight, CheckCircle2, LoaderCircle } from 'lucide-react'
+import { CheckCircle2, LoaderCircle } from 'lucide-react'
 
 export default function AdmissionInquiry() {
   const [status, setStatus] = useState('idle')
@@ -64,8 +64,8 @@ export default function AdmissionInquiry() {
               <input required name="security" type="number" className="ml-3 w-24 h-12 px-3 border border-slate-300 bg-white"/>
             </label>
             <label className="text-sm text-slate-700 flex items-start gap-3"><input required name="consent" type="checkbox" className="mt-1"/> I consent to GIFT contacting me about admissions.</label>
-            <button type="submit" disabled={status === 'loading'} className="group inline-flex min-h-14 w-full items-center justify-center gap-2 rounded-md bg-gradient-to-r from-[#ffc928] via-[#f5b800] to-[#f59e0b] px-6 font-extrabold tracking-wide text-[#0b2545] shadow-[0_8px_18px_rgba(245,184,0,0.3)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_12px_24px_rgba(245,184,0,0.4)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0b2545] disabled:cursor-not-allowed disabled:opacity-70 md:col-span-2 md:w-auto md:min-w-64 md:justify-self-start">
-              {status === 'loading' ? <><LoaderCircle className="animate-spin" size={18}/>Submitting...</> : <>Submit Inquiry <ArrowRight size={18} className="transition-transform group-hover:translate-x-1"/></>}
+            <button disabled={status === 'loading'} className="md:col-span-2 h-12 bg-academic-navy text-white font-bold flex items-center justify-center gap-2 disabled:opacity-70">
+              {status === 'loading' ? <><LoaderCircle className="animate-spin" size={18}/>Submitting...</> : 'Submit Inquiry'}
             </button>
           </form>
         )}
