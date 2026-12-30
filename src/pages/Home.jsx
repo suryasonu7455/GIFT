@@ -8,7 +8,6 @@ import WhyGiftGrid from '../components/WhyGiftGrid'
 import TestimonialBanner from '../components/TestimonialBanner'
 import EventCards from '../components/EventCards'
 import NoticeCarousel from '../components/NoticeCarousel'
-import SocialShareStrip from '../components/SocialShareStrip'
 import LocationMap from '../components/LocationMap'
 import { campusEnquiry, enquiryBannerImage, homepageAbout, homepageIntroduction, leadershipImages, leadershipIntroduction, recruiterIntroduction, recruiterPanels } from '../data/homeData'
 
@@ -16,7 +15,6 @@ export default function Home() {
   return (
     <>
       <HeroSlider/>
-      <SocialShareStrip/>
       <BadgeStrip/>
       <section className="bg-white py-8 md:py-10">
         <div className="container-gift">

@@ -4,7 +4,6 @@ import TopBar from '../components/TopBar'
 import Navbar from '../components/Navbar'
 import Footer from '../components/Footer'
 import FloatingActions from '../components/FloatingActions'
-import VirtualTourButton from '../components/VirtualTourButton'
 
 export default function MainLayout() {
   const { pathname, hash } = useLocation()
@@ -24,7 +23,6 @@ export default function MainLayout() {
       <main><Outlet /></main>
       <Footer />
       <FloatingActions />
-      <VirtualTourButton />
     </div>
   )
 }

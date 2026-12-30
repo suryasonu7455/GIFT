@@ -24,7 +24,7 @@ export default function FloatingActions() {
 
   return (
     <>
-      <nav className="fixed right-0 top-1/2 -translate-y-1/2 z-50 flex flex-col items-end gap-1" aria-label="Quick links">
+      <nav className="fixed right-0 top-1/2 z-50 flex -translate-y-1/2 flex-col items-end gap-0" aria-label="Quick links">
         {floatingLinks.map(({ label, href, icon, colorClass }) => {
           const Icon = icons[icon]
 
@@ -36,7 +36,7 @@ export default function FloatingActions() {
               rel="noopener noreferrer"
               aria-label={label}
               title={label}
-              className={`group flex h-10 w-10 items-center overflow-hidden rounded-l-md text-white transition-all duration-300 ease-out hover:w-44 hover:pl-3 focus-visible:w-44 focus-visible:pl-3 ${colorClass}`}
+              className={`group flex h-10 w-10 items-center overflow-hidden rounded-none text-white transition-all duration-300 ease-out hover:w-44 hover:pl-3 focus-visible:w-44 focus-visible:pl-3 ${colorClass}`}
             >
               <span className="flex h-10 w-10 shrink-0 items-center justify-center">
                 <Icon size={19} aria-hidden="true"/>
