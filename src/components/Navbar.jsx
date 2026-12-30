@@ -89,29 +89,24 @@ export default function Navbar() {
 
   return (
     <header ref={headerRef} className="sticky top-0 z-50 bg-[#E5EAEC] shadow-sm">
-      <div className="container-gift relative flex h-[72px] items-center justify-between lg:h-[150px] lg:justify-start">
-        <Link to="/" className="flex h-[56px] w-[56px] shrink-0 items-center justify-center rounded-full bg-white p-1 shadow-sm lg:absolute lg:left-0 lg:bottom-[-58px] lg:z-[60] lg:h-[130px] lg:w-[130px]" aria-label="GIFT Autonomous home">
+      <div className="container-gift relative flex h-[72px] items-center justify-between md:h-[clamp(105px,12vw,150px)] md:justify-start">
+        <Link to="/" className="flex h-[56px] w-[56px] shrink-0 items-center justify-center rounded-full bg-white p-1 shadow-sm md:absolute md:left-0 md:bottom-[-58px] md:z-[60] md:h-[clamp(86px,9vw,130px)] md:w-[clamp(86px,9vw,130px)]" aria-label="GIFT Autonomous home">
           <img src={giftLogo} alt="GIFT Autonomous" className="h-full w-full object-contain"/>
         </Link>
-        <div className="hidden min-w-0 flex-1 lg:ml-[170px] lg:grid lg:grid-cols-[1.05fr_1fr] lg:items-start lg:gap-x-10 lg:pt-[24px]">
-          <DesktopNavigation
-            items={NAV_ITEMS.slice(0, 6)}
-            desktopOpen={desktopOpen}
-            setDesktopOpen={setDesktopOpen}
-            onNavigate={closeMenu}
-            className="w-full justify-start gap-x-5"
-          />
-          <DesktopNavigation
-            items={NAV_ITEMS.slice(6)}
-            desktopOpen={desktopOpen}
-            setDesktopOpen={setDesktopOpen}
-            onNavigate={closeMenu}
-            className="w-full justify-start gap-x-4"
-          />
+        <div className="hidden min-w-0 flex-1 md:ml-[clamp(110px,11vw,170px)] md:grid md:grid-cols-[1.05fr_1fr] md:items-start md:gap-x-[clamp(12px,2vw,40px)] md:pt-[clamp(12px,2vw,24px)]">
+          <div className="flex flex-col gap-1">
+            <DesktopNavigation items={NAV_ITEMS.slice(0, 5)} desktopOpen={desktopOpen} setDesktopOpen={setDesktopOpen} onNavigate={closeMenu} className="w-full justify-start gap-x-[clamp(8px,1.1vw,20px)]"/>
+            <DesktopNavigation items={NAV_ITEMS.slice(5, 6)} desktopOpen={desktopOpen} setDesktopOpen={setDesktopOpen} onNavigate={closeMenu} className="w-full justify-start"/>
+          </div>
+          <div className="flex flex-col gap-1">
+            <DesktopNavigation items={NAV_ITEMS.slice(6, 9)} desktopOpen={desktopOpen} setDesktopOpen={setDesktopOpen} onNavigate={closeMenu} className="w-full justify-start gap-x-[clamp(8px,1vw,16px)]"/>
+            <DesktopNavigation items={NAV_ITEMS.slice(9, 13)} desktopOpen={desktopOpen} setDesktopOpen={setDesktopOpen} onNavigate={closeMenu} className="w-full justify-start gap-x-[clamp(8px,1vw,16px)]"/>
+            <DesktopNavigation items={NAV_ITEMS.slice(13, 15)} desktopOpen={desktopOpen} setDesktopOpen={setDesktopOpen} onNavigate={closeMenu} className="w-full justify-start gap-x-[clamp(8px,1vw,16px)]"/>
+          </div>
         </div>
-        <button onClick={() => setOpen(true)} className="ml-auto p-2 text-academic-navy lg:hidden" aria-label="Open menu"><Menu size={28}/></button>
+        <button onClick={() => setOpen(true)} className="ml-auto p-2 text-academic-navy md:hidden" aria-label="Open menu"><Menu size={28}/></button>
       </div>
-      {open && <div className="fixed inset-0 z-[60] lg:hidden">
+      {open && <div className="fixed inset-0 z-[60] md:hidden">
         <button className="absolute inset-0 bg-black/50" onClick={closeMenu} aria-label="Close menu"/>
         <div className="absolute right-0 top-0 h-full w-[360px] max-w-[90vw] overflow-y-auto bg-white">
           <div className="sticky top-0 z-10 flex h-16 items-center justify-between bg-academic-navy px-5 text-white"><b>MENU</b><button onClick={closeMenu} aria-label="Close menu"><X/></button></div>
