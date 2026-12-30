@@ -46,7 +46,7 @@ function DesktopNavigation({ items, desktopOpen, setDesktopOpen, onNavigate, cla
         onMouseEnter={() => setDesktopOpen(item.label)}
         onMouseLeave={() => setDesktopOpen(null)}>
         <button onClick={() => setDesktopOpen(current => current === item.label ? null : item.label)}
-          className="flex h-8 items-center gap-1 whitespace-nowrap text-[14px] font-extrabold text-academic-navy hover:text-academic-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-academic-navy"
+          className="flex h-8 items-center gap-1 whitespace-nowrap text-[clamp(13px,1.05vw,16px)] font-[800] text-academic-navy hover:text-academic-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-academic-navy"
           aria-expanded={desktopOpen === item.label}>
           {item.label}<ChevronDown size={12} className="text-academic-gold"/>
         </button>
@@ -54,7 +54,7 @@ function DesktopNavigation({ items, desktopOpen, setDesktopOpen, onNavigate, cla
           <DesktopMenuItems items={item.children} onNavigate={onNavigate}/>
         </div>
       </div>
-    ) : <NavLink key={item.label} to={item.to} className={({ isActive }) => `flex h-8 items-center whitespace-nowrap text-[14px] font-extrabold ${isActive ? 'text-academic-gold' : 'text-academic-navy hover:text-academic-gold'}`}>{item.label}</NavLink>)}
+    ) : <NavLink key={item.label} to={item.to} className={({ isActive }) => `flex h-8 items-center whitespace-nowrap text-[clamp(13px,1.05vw,16px)] font-[800] ${isActive ? 'text-academic-gold' : 'text-academic-navy hover:text-academic-gold'}`}>{item.label}</NavLink>)}
   </nav>
 }
 

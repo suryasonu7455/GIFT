@@ -6,11 +6,11 @@ export default function TopBar() {
   return (
     <div className="bg-[#fff3b0] text-gift-brand-ink">
       <div className="container-gift grid h-[62px] grid-cols-[1fr_auto] items-center gap-3 md:h-[72px]">
-        <div className="text-center md:text-left">
-          <div className="heading-serif text-[15px] font-bold leading-tight text-[#4d73d8] sm:text-xl md:ml-[18%] md:text-[34px]">
+        <div className="mx-auto flex w-full max-w-[620px] flex-col items-center text-center md:max-w-none">
+          <div className="heading-serif whitespace-nowrap text-[clamp(14px,2.6vw,34px)] font-bold leading-tight text-[#4d73d8]">
             GIFT Autonomous Bhubaneswar
           </div>
-          <div className="text-[5px] font-bold leading-tight text-[#e0002b] sm:text-[7px] md:ml-[18%] md:text-[8px]">
+          <div className="whitespace-nowrap text-[clamp(5px,0.72vw,8px)] font-bold leading-tight text-[#e0002b]">
             An Institution with A++ Grade by NAAC | Approved by UGC / AICTE / Govt. of Odisha
           </div>
         </div>
