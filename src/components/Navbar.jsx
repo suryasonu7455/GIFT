@@ -14,15 +14,23 @@ function MenuLink({ item, onNavigate, className = '', style }) {
 }
 
 function DesktopMenuItems({ items, onNavigate, depth = 0 }) {
-  return <div className={depth ? 'ml-3 border-l border-slate-200 pl-2' : ''}>
+  return <div className={depth ? 'w-[260px]' : 'w-[290px]'}>
     {items.map((item, index) => item.children ? (
-      <details key={`${item.label}-${index}`} className="group">
-        <summary className="flex cursor-pointer list-none items-center justify-between gap-3 border-b border-slate-100 px-4 py-2.5 text-sm font-semibold text-slate-700 hover:bg-academic-slate hover:text-academic-navy">
-          {item.to ? <Link to={item.to} onClick={event => { event.stopPropagation(); onNavigate() }}>{item.label}</Link> : item.label}<ChevronRight size={14} className="shrink-0 transition-transform group-open:rotate-90"/>
-        </summary>
-        <DesktopMenuItems items={item.children} onNavigate={onNavigate} depth={depth + 1}/>
-      </details>
-    ) : <MenuLink key={`${item.label}-${index}`} item={item} onNavigate={onNavigate} className="flex items-center justify-between gap-3 border-b border-slate-100 px-4 py-2.5 text-sm text-slate-700 hover:bg-academic-navy hover:text-white"/>)}
+      <div key={`${item.label}-${index}`} className="group/nested relative">
+        <div className="flex cursor-pointer items-center justify-between gap-3 bg-[#EF5921] px-4 py-2.5 text-sm font-bold text-white transition-colors hover:bg-[#E9A502]">
+          {item.to ? <Link to={item.to} onClick={onNavigate} className="flex-1">{item.label}</Link> : <span className="flex-1">{item.label}</span>}
+          <ChevronRight size={14} className="shrink-0"/>
+        </div>
+        <div className="invisible absolute left-full top-0 z-[80] opacity-0 shadow-xl transition-all group-hover/nested:visible group-hover/nested:opacity-100">
+          <DesktopMenuItems items={item.children} onNavigate={onNavigate} depth={depth + 1}/>
+        </div>
+      </div>
+    ) : <MenuLink
+      key={`${item.label}-${index}`}
+      item={item}
+      onNavigate={onNavigate}
+      className="flex items-center justify-between gap-3 bg-[#EF5921] px-4 py-2.5 text-sm font-bold text-white transition-colors hover:bg-[#E9A502] hover:text-white"
+    />)}
   </div>
 }
 
@@ -50,7 +58,10 @@ function DesktopNavigation({ items, desktopOpen, setDesktopOpen, onNavigate, cla
           aria-expanded={desktopOpen === item.label}>
           {item.label}<ChevronDown size={12} className="text-academic-gold"/>
         </button>
-        <div className={`absolute right-0 top-full z-[70] max-h-[72vh] w-[min(290px,calc(100vw-2rem))] overflow-y-auto border-t-4 border-academic-amber bg-white shadow-xl transition-all ${desktopOpen === item.label ? 'visible translate-y-0 opacity-100' : 'invisible translate-y-2 opacity-0'}`}>
+        <div
+          className={`absolute right-0 top-full z-[70] max-h-[72vh] w-auto overflow-visible border-t-4 border-academic-amber bg-[#EF5921] shadow-xl transition-all ${desktopOpen === item.label ? 'visible translate-y-0 opacity-100' : 'invisible translate-y-2 opacity-0'}`}
+          onMouseEnter={() => setDesktopOpen(item.label)}
+        >
           <DesktopMenuItems items={item.children} onNavigate={onNavigate}/>
         </div>
       </div>
