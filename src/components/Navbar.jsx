@@ -93,8 +93,21 @@ export default function Navbar() {
         <Link to="/" className="flex h-[56px] w-[56px] shrink-0 items-center justify-center rounded-full bg-white p-1 shadow-sm lg:absolute lg:left-0 lg:top-1/2 lg:h-[90px] lg:w-[90px] lg:-translate-y-1/2" aria-label="GIFT Autonomous home">
           <img src={giftLogo} alt="GIFT Autonomous" className="h-full w-full object-contain"/>
         </Link>
-        <div className="hidden min-w-0 flex-1 items-center lg:ml-[112px] lg:flex">
-          <DesktopNavigation items={NAV_ITEMS} desktopOpen={desktopOpen} setDesktopOpen={setDesktopOpen} onNavigate={closeMenu} className="w-full justify-end gap-x-5 gap-y-1"/>
+        <div className="hidden min-w-0 flex-1 lg:ml-[112px] lg:grid lg:grid-cols-2 lg:items-start lg:gap-x-8">
+          <DesktopNavigation
+            items={NAV_ITEMS.slice(0, 6)}
+            desktopOpen={desktopOpen}
+            setDesktopOpen={setDesktopOpen}
+            onNavigate={closeMenu}
+            className="w-full justify-start gap-x-5"
+          />
+          <DesktopNavigation
+            items={NAV_ITEMS.slice(6)}
+            desktopOpen={desktopOpen}
+            setDesktopOpen={setDesktopOpen}
+            onNavigate={closeMenu}
+            className="w-full justify-start gap-x-4"
+          />
         </div>
         <button onClick={() => setOpen(true)} className="ml-auto p-2 text-academic-navy lg:hidden" aria-label="Open menu"><Menu size={28}/></button>
       </div>

@@ -4,14 +4,25 @@ import { INSTITUTE_INFO } from '../data/navigation'
 
 export default function TopBar() {
   return (
-    <div className="bg-[#fff5cc] text-gift-brand-ink">
-      <div className="container-gift flex h-12 items-center justify-end gap-2 sm:gap-4">
-        <div className="flex items-center gap-1 whitespace-nowrap text-[7px] sm:gap-1.5 sm:text-[11px] md:text-xs">
-          <a href={`tel:${INSTITUTE_INFO.phone}`} className="flex items-center gap-1.5"><Phone size={12}/> {INSTITUTE_INFO.phone}</a>
-          <a href={`mailto:${INSTITUTE_INFO.email}`} className="flex items-center gap-1.5"><Mail size={12}/> {INSTITUTE_INFO.email}</a>
+    <div className="bg-[#fff3b0] text-gift-brand-ink">
+      <div className="container-gift grid h-[70px] grid-cols-[1fr_auto] items-center gap-3 md:h-[86px]">
+        <div className="text-center md:text-left">
+          <div className="heading-serif text-[15px] font-bold leading-tight text-[#4d73d8] sm:text-xl md:ml-[22%] md:text-[31px]">
+            GIFT Autonomous Bhubaneswar
+          </div>
+          <div className="text-[6px] font-bold leading-tight text-[#e0002b] sm:text-[9px] md:ml-[22%] md:text-[11px]">
+            An Institution with A++ Grade by NAAC | Approved by UGC / AICTE / Govt. of Odisha
+          </div>
         </div>
-        <Link to="/admission-inquiry" className="group flex h-8 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-md bg-gradient-to-r from-[#1b8bb8] to-[#0d6f9e] px-2.5 text-[9px] font-extrabold tracking-wide text-white shadow-[0_3px_8px_rgba(13,111,158,0.3)] ring-1 ring-white/60 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_6px_14px_rgba(13,111,158,0.4)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-academic-navy sm:h-9 sm:px-3 sm:text-xs md:h-10 md:px-4 md:text-sm">
-          <Send size={14} className="transition-transform group-hover:translate-x-0.5"/> Admission Enquiry Form
+        <div className="hidden items-center gap-5 xl:flex">
+          <a href={`tel:${INSTITUTE_INFO.phone}`} className="flex items-center gap-2 whitespace-nowrap text-sm font-bold"><Phone size={18} className="text-academic-navy"/> {INSTITUTE_INFO.phoneDisplay}</a>
+          <a href={`mailto:${INSTITUTE_INFO.email}`} className="flex items-center gap-2 whitespace-nowrap text-sm font-bold"><Mail size={17} className="text-academic-navy"/> {INSTITUTE_INFO.email}</a>
+          <Link to="/admission-inquiry" className="flex h-12 items-center gap-2 whitespace-nowrap rounded bg-[#177da8] px-7 text-sm font-bold text-white hover:bg-academic-navy">
+            <Send size={16}/> Admission Enquiry Form
+          </Link>
+        </div>
+        <Link to="/admission-inquiry" className="flex h-9 items-center gap-1 rounded bg-[#177da8] px-3 text-[9px] font-bold text-white md:hidden">
+          <Send size={12}/> Enquiry
         </Link>
       </div>
     </div>
