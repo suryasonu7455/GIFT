@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
 import HeroSlider from '../components/HeroSlider'
-import AccreditationStrip from '../components/AccreditationStrip'
+import BadgeStrip from '../components/BadgeStrip'
 import CourseCarousel from '../components/CourseCarousel'
 import StatsCounter from '../components/StatsCounter'
 import WhyGiftGrid from '../components/WhyGiftGrid'
@@ -15,7 +15,7 @@ export default function Home() {
   return (
     <>
       <HeroSlider/>
-      <AccreditationStrip/>
+      <BadgeStrip/>
       <section className="bg-white py-8 md:py-10">
         <div className="container-gift">
           <div className="mx-auto max-w-4xl text-center">

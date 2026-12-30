@@ -4,15 +4,23 @@ import { INSTITUTE_INFO } from '../data/navigation'
 
 export default function TopBar() {
   return (
-    <div className="bg-[#fff5cc] text-gift-brand-ink">
-      <div className="container-gift flex h-12 items-center justify-end gap-2 sm:gap-4">
-        <div className="flex items-center gap-1 whitespace-nowrap text-[7px] sm:gap-1.5 sm:text-[11px] md:text-xs">
-          <a href={`tel:${INSTITUTE_INFO.phone}`} className="flex items-center gap-1.5"><Phone size={12}/> {INSTITUTE_INFO.phone}</a>
-          <a href={`mailto:${INSTITUTE_INFO.email}`} className="flex items-center gap-1.5"><Mail size={12}/> {INSTITUTE_INFO.email}</a>
+    <div className="sticky top-0 z-[52] bg-[#fff3b0] text-gift-brand-ink">
+      <div className="container-gift grid min-h-[62px] grid-cols-1 items-center gap-1 py-2 md:min-h-[72px] md:grid-cols-[minmax(250px,1fr)_auto] md:py-1">
+        <div className="mx-auto flex w-full flex-col items-center text-center md:ml-0">
+          <div className="heading-serif whitespace-nowrap text-[clamp(12px,2.5vw,34px)] font-bold leading-tight text-[#4d73d8]">
+            GIFT Autonomous Bhubaneswar
+          </div>
+          <div className="whitespace-nowrap text-[clamp(4.5px,0.68vw,8px)] font-bold leading-tight text-[#e0002b]">
+            An Institution with A++ Grade by NAAC | Approved by UGC / AICTE / Govt. of Odisha
+          </div>
         </div>
-        <Link to="/admission-inquiry" className="group flex h-8 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-md bg-gradient-to-r from-[#1b8bb8] to-[#0d6f9e] px-2.5 text-[9px] font-extrabold tracking-wide text-white shadow-[0_3px_8px_rgba(13,111,158,0.3)] ring-1 ring-white/60 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_6px_14px_rgba(13,111,158,0.4)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-academic-navy sm:h-9 sm:px-3 sm:text-xs md:h-10 md:px-4 md:text-sm">
-          <Send size={14} className="transition-transform group-hover:translate-x-0.5"/> Admission Enquiry Form
-        </Link>
+        <div className="flex flex-wrap items-center justify-center gap-1.5 md:justify-end md:gap-3">
+          <a href={`tel:${INSTITUTE_INFO.phone}`} className="flex items-center gap-1 whitespace-nowrap text-[clamp(8px,0.75vw,14px)] font-bold"><Phone size={12} className="text-academic-navy"/> {INSTITUTE_INFO.phoneDisplay}</a>
+          <a href={`mailto:${INSTITUTE_INFO.email}`} className="flex items-center gap-1 whitespace-nowrap text-[clamp(8px,0.75vw,14px)] font-bold"><Mail size={12} className="text-academic-navy"/> {INSTITUTE_INFO.email}</a>
+          <Link to="/admission-inquiry" className="flex h-8 items-center gap-1 whitespace-nowrap rounded bg-[#177da8] px-2.5 text-[clamp(8px,0.75vw,14px)] font-bold text-white hover:bg-academic-navy md:h-10 md:px-4">
+            <Send size={12}/> Admission Enquiry Form
+          </Link>
+        </div>
       </div>
     </div>
   )

@@ -13,37 +13,33 @@ export const floatingLinks = [
   },
   {
     label: 'Facebook',
-    href: 'https://www.facebook.com/',
+    href: 'https://www.facebook.com/gift.edu.in/',
     icon: 'facebook',
     colorClass: 'bg-[#1877F2]',
-    isPlaceholder: true,
   },
   {
     label: 'Twitter',
-    href: 'https://twitter.com/',
+    href: 'https://twitter.com/GIFTBBSR/',
     icon: 'twitter',
     colorClass: 'bg-[#1DA1F2]',
-    isPlaceholder: true,
   },
   {
     label: 'YouTube',
-    href: 'https://www.youtube.com/@gandhiinstitutefortechnolo9195/streams',
+    href: 'https://www.youtube.com/@GIFTAutonomousBBSR',
     icon: 'youtube',
     colorClass: 'bg-[#FF0000]',
   },
   {
     label: 'LinkedIn',
-    href: 'https://www.linkedin.com/',
+    href: 'https://www.linkedin.com/in/gandhi-institute-for-technology-gift-autonomous-70942079/',
     icon: 'linkedin',
     colorClass: 'bg-[#0A66C2]',
-    isPlaceholder: true,
   },
   {
     label: 'Instagram',
-    href: 'https://www.instagram.com/',
+    href: 'https://www.instagram.com/gift.autonomous.bhubaneswar/',
     icon: 'instagram',
     colorClass: 'bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888]',
-    isPlaceholder: true,
   },
 ]
 

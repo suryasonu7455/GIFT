@@ -20,23 +20,24 @@ export default function HeroSlider() {
   const move = delta => setIndex(value => (value + delta + heroSlides.length) % heroSlides.length)
 
   return (
-    <section onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)} className="relative flex min-h-[320px] items-center overflow-hidden bg-academic-navy pb-20 sm:pb-24 md:min-h-[500px] lg:pb-28">
-      {heroSlides.map((slide, slideIndex) => (
-        <div key={slide.image} aria-hidden={slideIndex !== index} className={`absolute inset-0 transition-opacity duration-700 ${slideIndex === index ? 'opacity-100' : 'opacity-0'}`}>
-          {failed[slideIndex]
-            ? <div className="h-full w-full bg-gradient-to-r from-academic-navy-dark to-academic-blue"/>
-            : <img src={slideImages[slideIndex]} alt="" className="h-full w-full object-cover object-center" onError={() => setFailed(value => ({ ...value, [slideIndex]: true }))}/>}
-          <div className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/45 to-black/20"/>
-          {slideIndex === index && <div className="absolute inset-0 flex items-center">
-            <div className="container-gift text-white">
-              <h1 className="ml-12 max-w-[430px] font-heading text-[24px] font-normal leading-[1.2] sm:ml-16 sm:text-3xl md:ml-[7%] md:text-[40px]">{slide.title}</h1>
-              {slide.subtitle && <p className="ml-12 mt-4 max-w-[430px] text-sm leading-6 text-slate-100 sm:ml-16 md:ml-[7%] md:text-base">{slide.subtitle}</p>}
-            </div>
-          </div>}
-        </div>
-      ))}
-      <button onClick={() => move(-1)} className="absolute left-[5%] top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-gift-brand-yellow text-academic-navy hover:bg-white md:h-16 md:w-16" aria-label="Previous slide"><ChevronLeft size={25}/></button>
-      <button onClick={() => move(1)} className="absolute right-[5%] top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-gift-brand-yellow text-academic-navy hover:bg-white md:h-16 md:w-16" aria-label="Next slide"><ChevronRight size={25}/></button>
+    <section onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)} className="relative z-0 flex min-h-[360px] items-center overflow-hidden bg-academic-navy md:min-h-[580px] lg:min-h-[620px]">
+      <div className="absolute inset-0 flex transition-transform duration-700 ease-in-out" style={{ transform: `translateX(-${index * 100}%)` }}>
+        {heroSlides.map((slide, slideIndex) => (
+          <div key={slide.image} aria-hidden={slideIndex !== index} className="relative h-full w-full shrink-0">
+            {failed[slideIndex]
+              ? <div className="h-full w-full bg-academic-navy"/>
+              : <img src={slideImages[slideIndex]} alt="" className="h-full w-full object-cover object-center" onError={() => setFailed(value => ({ ...value, [slideIndex]: true }))}/>}
+          </div>
+        ))}
+      </div>
+      <button onClick={() => move(-1)} className="absolute inset-y-0 left-0 z-10 w-1/2 cursor-w-resize" aria-label="Previous slide"/>
+      <button onClick={() => move(1)} className="absolute inset-y-0 right-0 z-10 w-1/2 cursor-e-resize" aria-label="Next slide"/>
+      <button onClick={() => move(-1)} className="absolute left-[2%] top-1/2 z-20 flex h-10 w-10 -translate-y-1/2 items-center justify-center text-white drop-shadow-[0_2px_4px_rgba(0,0,0,0.75)] md:h-14 md:w-14" aria-label="Previous slide with arrow">
+        <ChevronLeft className="h-8 w-8 md:h-10 md:w-10" strokeWidth={3}/>
+      </button>
+      <button onClick={() => move(1)} className="absolute right-[2%] top-1/2 z-20 flex h-10 w-10 -translate-y-1/2 items-center justify-center text-white drop-shadow-[0_2px_4px_rgba(0,0,0,0.75)] md:h-14 md:w-14" aria-label="Next slide with arrow">
+        <ChevronRight className="h-8 w-8 md:h-10 md:w-10" strokeWidth={3}/>
+      </button>
       <div className="absolute bottom-4 left-1/2 flex -translate-x-1/2 gap-2 md:bottom-5" aria-label="Choose slide">
         {heroSlides.map((_, slideIndex) => <button key={slideIndex} onClick={() => setIndex(slideIndex)} aria-label={`Slide ${slideIndex + 1}`} aria-current={slideIndex === index} className={`h-2.5 rounded-full transition-all ${slideIndex === index ? 'w-8 bg-academic-amber' : 'w-2.5 bg-white/70'}`}/>)}
       </div>
