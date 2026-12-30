@@ -4,7 +4,7 @@ import { INSTITUTE_INFO } from '../data/navigation'
 
 export default function TopBar() {
   return (
-    <div className="bg-[#fff3b0] text-gift-brand-ink">
+    <div className="sticky top-0 z-[52] bg-[#fff3b0] text-gift-brand-ink">
       <div className="container-gift grid min-h-[62px] grid-cols-1 items-center gap-1 py-2 md:min-h-[72px] md:grid-cols-[minmax(250px,1fr)_auto] md:py-1">
         <div className="mx-auto flex w-full flex-col items-center text-center md:ml-0">
           <div className="heading-serif whitespace-nowrap text-[clamp(12px,2.5vw,34px)] font-bold leading-tight text-[#4d73d8]">
