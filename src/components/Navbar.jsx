@@ -101,7 +101,7 @@ export default function Navbar() {
   return (
     <header ref={headerRef} className="sticky top-[62px] z-50 bg-[#E5EAEC] shadow-sm md:top-[72px]">
       <div className="container-gift relative flex h-[72px] items-center justify-between md:h-[clamp(105px,12vw,150px)] md:justify-start">
-        <Link to="/" className="flex h-[56px] w-[56px] shrink-0 items-center justify-center rounded-full bg-white p-1 shadow-sm md:absolute md:left-0 md:bottom-[-58px] md:z-[60] md:h-[clamp(86px,9vw,130px)] md:w-[clamp(86px,9vw,130px)]" aria-label="GIFT Autonomous home">
+        <Link to="/" className="flex h-[56px] w-[56px] shrink-0 items-center justify-center rounded-full bg-[#E5EAEC] p-1 shadow-sm md:absolute md:left-0 md:bottom-[-58px] md:z-[60] md:h-[clamp(86px,9vw,130px)] md:w-[clamp(86px,9vw,130px)]" aria-label="GIFT Autonomous home">
           <img src={giftLogo} alt="GIFT Autonomous" className="h-full w-full object-contain"/>
         </Link>
         <div className="hidden min-w-0 flex-1 md:ml-[clamp(110px,11vw,170px)] md:grid md:grid-cols-[1.05fr_1fr] md:items-start md:gap-x-[clamp(12px,2vw,40px)] md:pt-[clamp(12px,2vw,24px)]">
