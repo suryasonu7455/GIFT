@@ -40,13 +40,13 @@ function MobileMenuItems({ items, onNavigate, depth = 0 }) {
 }
 
 function DesktopNavigation({ items, desktopOpen, setDesktopOpen, onNavigate, className }) {
-  return <nav className={`flex min-w-0 flex-wrap content-center items-center gap-x-4 gap-y-3 ${className}`} aria-label="Primary navigation">
+  return <nav className={`flex min-w-0 flex-wrap content-start items-start gap-x-4 gap-y-1 ${className}`} aria-label="Primary navigation">
     {items.map(item => item.children ? (
       <div key={item.label} className="relative flex h-8 items-center"
         onMouseEnter={() => setDesktopOpen(item.label)}
         onMouseLeave={() => setDesktopOpen(null)}>
         <button onClick={() => setDesktopOpen(current => current === item.label ? null : item.label)}
-          className="flex h-full items-center gap-1 whitespace-nowrap text-sm font-bold text-academic-navy hover:text-academic-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-academic-navy"
+          className="flex h-8 items-center gap-1 whitespace-nowrap text-[14px] font-extrabold text-academic-navy hover:text-academic-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-academic-navy"
           aria-expanded={desktopOpen === item.label}>
           {item.label}<ChevronDown size={12} className="text-academic-gold"/>
         </button>
@@ -54,7 +54,7 @@ function DesktopNavigation({ items, desktopOpen, setDesktopOpen, onNavigate, cla
           <DesktopMenuItems items={item.children} onNavigate={onNavigate}/>
         </div>
       </div>
-    ) : <NavLink key={item.label} to={item.to} className={({ isActive }) => `flex h-8 items-center whitespace-nowrap text-sm font-bold ${isActive ? 'text-academic-gold' : 'text-academic-navy hover:text-academic-gold'}`}>{item.label}</NavLink>)}
+    ) : <NavLink key={item.label} to={item.to} className={({ isActive }) => `flex h-8 items-center whitespace-nowrap text-[14px] font-extrabold ${isActive ? 'text-academic-gold' : 'text-academic-navy hover:text-academic-gold'}`}>{item.label}</NavLink>)}
   </nav>
 }
 
@@ -88,12 +88,12 @@ export default function Navbar() {
   }
 
   return (
-    <header ref={headerRef} className="sticky top-0 z-50 bg-white shadow-sm">
-      <div className="container-gift relative flex h-[72px] items-center justify-between lg:h-[116px] lg:justify-start">
-        <Link to="/" className="flex h-[56px] w-[56px] shrink-0 items-center justify-center rounded-full bg-white p-1 shadow-sm lg:absolute lg:left-0 lg:top-1/2 lg:h-[90px] lg:w-[90px] lg:-translate-y-1/2" aria-label="GIFT Autonomous home">
+    <header ref={headerRef} className="sticky top-0 z-50 bg-[#E5EAEC] shadow-sm">
+      <div className="container-gift relative flex h-[72px] items-center justify-between lg:h-[150px] lg:justify-start">
+        <Link to="/" className="flex h-[56px] w-[56px] shrink-0 items-center justify-center rounded-full bg-white p-1 shadow-sm lg:absolute lg:left-0 lg:bottom-[-58px] lg:z-[60] lg:h-[130px] lg:w-[130px]" aria-label="GIFT Autonomous home">
           <img src={giftLogo} alt="GIFT Autonomous" className="h-full w-full object-contain"/>
         </Link>
-        <div className="hidden min-w-0 flex-1 lg:ml-[112px] lg:grid lg:grid-cols-2 lg:items-start lg:gap-x-8">
+        <div className="hidden min-w-0 flex-1 lg:ml-[170px] lg:grid lg:grid-cols-[1.05fr_1fr] lg:items-start lg:gap-x-10 lg:pt-[24px]">
           <DesktopNavigation
             items={NAV_ITEMS.slice(0, 6)}
             desktopOpen={desktopOpen}

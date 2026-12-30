@@ -5,12 +5,12 @@ import { INSTITUTE_INFO } from '../data/navigation'
 export default function TopBar() {
   return (
     <div className="bg-[#fff3b0] text-gift-brand-ink">
-      <div className="container-gift grid h-[70px] grid-cols-[1fr_auto] items-center gap-3 md:h-[86px]">
+      <div className="container-gift grid h-[62px] grid-cols-[1fr_auto] items-center gap-3 md:h-[72px]">
         <div className="text-center md:text-left">
-          <div className="heading-serif text-[15px] font-bold leading-tight text-[#4d73d8] sm:text-xl md:ml-[22%] md:text-[31px]">
+          <div className="heading-serif text-[15px] font-bold leading-tight text-[#4d73d8] sm:text-xl md:ml-[18%] md:text-[34px]">
             GIFT Autonomous Bhubaneswar
           </div>
-          <div className="text-[6px] font-bold leading-tight text-[#e0002b] sm:text-[9px] md:ml-[22%] md:text-[11px]">
+          <div className="text-[5px] font-bold leading-tight text-[#e0002b] sm:text-[7px] md:ml-[18%] md:text-[8px]">
             An Institution with A++ Grade by NAAC | Approved by UGC / AICTE / Govt. of Odisha
           </div>
         </div>
