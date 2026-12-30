@@ -20,7 +20,7 @@ export default function HeroSlider() {
   const move = delta => setIndex(value => (value + delta + heroSlides.length) % heroSlides.length)
 
   return (
-    <section onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)} className="relative z-0 flex min-h-[320px] items-center overflow-hidden bg-academic-navy md:min-h-[500px]">
+    <section onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)} className="relative z-0 flex min-h-[360px] items-center overflow-hidden bg-academic-navy md:min-h-[580px] lg:min-h-[620px]">
       <div className="absolute inset-0 flex transition-transform duration-700 ease-in-out" style={{ transform: `translateX(-${index * 100}%)` }}>
         {heroSlides.map((slide, slideIndex) => (
           <div key={slide.image} aria-hidden={slideIndex !== index} className="relative h-full w-full shrink-0">
