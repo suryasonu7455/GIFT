@@ -1,13 +1,14 @@
 import { Link } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
 import HeroSlider from '../components/HeroSlider'
-import AccreditationStrip from '../components/AccreditationStrip'
+import BadgeStrip from '../components/BadgeStrip'
 import CourseCarousel from '../components/CourseCarousel'
 import StatsCounter from '../components/StatsCounter'
 import WhyGiftGrid from '../components/WhyGiftGrid'
 import TestimonialBanner from '../components/TestimonialBanner'
 import EventCards from '../components/EventCards'
 import NoticeCarousel from '../components/NoticeCarousel'
+import SocialShareStrip from '../components/SocialShareStrip'
 import LocationMap from '../components/LocationMap'
 import { campusEnquiry, enquiryBannerImage, homepageAbout, homepageIntroduction, leadershipImages, leadershipIntroduction, recruiterIntroduction, recruiterPanels } from '../data/homeData'
 
@@ -15,7 +16,8 @@ export default function Home() {
   return (
     <>
       <HeroSlider/>
-      <AccreditationStrip/>
+      <SocialShareStrip/>
+      <BadgeStrip/>
       <section className="bg-white py-8 md:py-10">
         <div className="container-gift">
           <div className="mx-auto max-w-4xl text-center">
