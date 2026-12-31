@@ -59,7 +59,7 @@ function DesktopNavigation({ items, desktopOpen, setDesktopOpen, onNavigate, cla
           {item.label}<ChevronDown size={12} className="text-academic-gold"/>
         </button>
         <div
-          className={`absolute right-0 top-full z-[70] max-h-[72vh] w-auto overflow-visible border-t-4 border-academic-amber bg-[#EF5921] shadow-xl transition-all ${desktopOpen === item.label ? 'visible translate-y-0 opacity-100' : 'invisible translate-y-2 opacity-0'}`}
+          className={`absolute right-0 top-full z-[70] max-h-[72vh] w-auto overflow-visible bg-[#EF5921] shadow-xl transition-all ${desktopOpen === item.label ? 'visible translate-y-0 opacity-100' : 'invisible translate-y-2 opacity-0'}`}
           onMouseEnter={() => setDesktopOpen(item.label)}
         >
           <DesktopMenuItems items={item.children} onNavigate={onNavigate}/>

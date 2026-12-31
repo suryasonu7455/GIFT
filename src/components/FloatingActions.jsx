@@ -1,14 +1,15 @@
 import { useEffect, useState } from 'react'
-import { ArrowUp, CreditCard, Facebook, Instagram, Linkedin, MessageCircle, Twitter, Youtube } from 'lucide-react'
+import { ArrowUp, CreditCard, Instagram } from 'lucide-react'
+import { RiWhatsappLine, RiLinkedinFill, RiYoutubeFill, RiTwitterFill, RiFacebookFill } from 'react-icons/ri'
 import { floatingLinks } from '../data/floatingLinks'
 
 const icons = {
   payment: CreditCard,
-  whatsapp: MessageCircle,
-  facebook: Facebook,
-  twitter: Twitter,
-  youtube: Youtube,
-  linkedin: Linkedin,
+  whatsapp: RiWhatsappLine,
+  facebook: RiFacebookFill,
+  twitter: RiTwitterFill,
+  youtube: RiYoutubeFill,
+  linkedin: RiLinkedinFill,
   instagram: Instagram,
 }
 
